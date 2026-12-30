@@ -38,7 +38,7 @@ T = {
   how="On paper, read by your phone",
   steps=[
     ("Write it, or paste it", "Copy a test you already have in Word or a PDF. Put an asterisk before each right answer and it becomes questions."),
-    ("Print it", "One answer sheet per person, with a name or without. Up to four versions, with everything in a different order."),
+    ("Print one, photocopy the rest", "Up to five versions that look the same: only the answers change place, so a letter copied from a neighbour is usually wrong. You don't need a list of who will come."),
     ("Photograph the sheets", "Point your phone at the code on your screen; there's no app to install. One photo per sheet, and the grade appears."),
     ("Done", "Grades by name in your group's grade book, or totals by area for a questionnaire. Ready to download as a spreadsheet."),
   ],
@@ -104,7 +104,7 @@ T = {
   how="En papel, leído por tu teléfono",
   steps=[
     ("Escríbela o pégala", "Copia una prueba que ya tienes en Word o PDF. Pon un asterisco antes de cada respuesta correcta y se convierte en preguntas."),
-    ("Imprímela", "Una hoja de respuestas por persona, con nombre o sin él. Hasta cuatro versiones, con todo en otro orden."),
+    ("Imprime una y fotocopia el resto", "Hasta cinco versiones que se ven iguales: solo cambian de lugar las respuestas, así que una letra copiada del vecino casi siempre está mal. No necesitas la lista de quién va a venir."),
     ("Fotografía las hojas", "Apunta tu teléfono al código de la pantalla; no hay que instalar ninguna app. Una foto por hoja, y aparece la nota."),
     ("Listo", "Las notas por nombre en el registro de tu grupo, o los totales por área si es un cuestionario. Todo se descarga en una hoja de cálculo."),
   ],
