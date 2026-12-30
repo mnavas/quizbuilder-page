@@ -1,0 +1,196 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "El sistema solar",
+  "description": "Doce preguntas para una clase.",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuántos planetas giran alrededor del Sol?",
+      "options": [
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      "correct_answer": "8",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Plutón es un planeta enano desde 2006."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "El Sol es una estrella.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Se ve más grande que las otras porque está mucho más cerca."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué planeta está más cerca del Sol?",
+      "options": [
+       "Mercurio",
+       "Venus",
+       "Marte",
+       "La Tierra"
+      ],
+      "correct_answer": "Mercurio"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué planeta es el más caliente?",
+      "options": [
+       "Mercurio",
+       "Venus",
+       "Marte",
+       "Júpiter"
+      ],
+      "correct_answer": "Venus",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Su aire espeso guarda el calor, y por eso le gana a Mercurio."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿A cuál llamamos el planeta rojo?",
+      "options": [
+       "Júpiter",
+       "Saturno",
+       "Marte",
+       "Neptuno"
+      ],
+      "correct_answer": "Marte",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Su polvo está lleno de óxido."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué planeta es el más grande?",
+      "options": [
+       "Saturno",
+       "La Tierra",
+       "Urano",
+       "Júpiter"
+      ],
+      "correct_answer": "Júpiter"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué planeta tiene anillos que se ven con un telescopio pequeño?",
+      "options": [
+       "Saturno",
+       "Marte",
+       "Venus",
+       "Mercurio"
+      ],
+      "correct_answer": "Saturno"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuántas lunas tiene la Tierra?",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "Ninguna"
+      ],
+      "correct_answer": "1"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuánto tarda la Tierra en dar la vuelta al Sol, más o menos?",
+      "options": [
+       "24 horas",
+       "28 días",
+       "365 días",
+       "100 días"
+      ],
+      "correct_answer": "365 días"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Por qué hay día y noche?",
+      "options": [
+       "La Tierra gira sobre sí misma",
+       "El Sol se mueve a nuestro alrededor",
+       "La Luna tapa al Sol",
+       "Por las nubes"
+      ],
+      "correct_answer": "La Tierra gira sobre sí misma"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuánto tarda la luz del Sol en llegar a nosotros, más o menos?",
+      "options": [
+       "1 segundo",
+       "8 horas",
+       "1 día",
+       "8 minutos"
+      ],
+      "correct_answer": "8 minutos"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué planeta está más lejos del Sol?",
+      "options": [
+       "Urano",
+       "Neptuno",
+       "Saturno",
+       "Júpiter"
+      ],
+      "correct_answer": "Neptuno"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "¿Cuánto conoces Ecuador?",
+  "description": "Quince preguntas sobre el país de la mitad del mundo.",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la montaña más alta del Ecuador?",
+      "options": [
+       "Cotopaxi",
+       "Chimborazo",
+       "Cayambe",
+       "Antisana"
+      ],
+      "correct_answer": "Chimborazo",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "6.263 metros."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "La cumbre del Chimborazo es el punto de la superficie más lejano del centro de la Tierra.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "La Tierra es más ancha en el ecuador, por eso le gana al Everest."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué moneda usa el Ecuador?",
+      "options": [
+       "El dólar",
+       "El sucre",
+       "El peso",
+       "El sol"
+      ],
+      "correct_answer": "El dólar",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Desde el año 2000. Antes era el sucre."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿De dónde es el «sombrero de Panamá»?",
+      "options": [
+       "Panamá",
+       "Cuba",
+       "Colombia",
+       "Ecuador"
+      ],
+      "correct_answer": "Ecuador",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Se teje con paja toquilla. Los más conocidos son los de Montecristi."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿En qué año visitó Charles Darwin las Galápagos?",
+      "options": [
+       "1735",
+       "1885",
+       "1835",
+       "1905"
+      ],
+      "correct_answer": "1835"
+     },
+     {
+      "type": "true_false",
+      "prompt": "Quito fue una de las primeras ciudades en la lista del Patrimonio Mundial.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "En 1978, junto con Cracovia."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué sopa espesa, con doce granos, se come en Semana Santa?",
+      "options": [
+       "Locro",
+       "Fanesca",
+       "Encebollado",
+       "Sancocho"
+      ],
+      "correct_answer": "Fanesca"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuándo se toma la colada morada?",
+      "options": [
+       "Por el Día de los Difuntos",
+       "En Navidad",
+       "En Carnaval",
+       "El Día de la Independencia"
+      ],
+      "correct_answer": "Por el Día de los Difuntos",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "A inicios de noviembre, con guaguas de pan."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuántas provincias tiene el Ecuador?",
+      "options": [
+       "12",
+       "18",
+       "24",
+       "32"
+      ],
+      "correct_answer": "24"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué se recuerda el 24 de mayo?",
+      "options": [
+       "La fundación de Quito",
+       "La Batalla de Pichincha",
+       "La llegada de Darwin",
+       "El Día del Trabajo"
+      ],
+      "correct_answer": "La Batalla de Pichincha",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "En 1822; selló la independencia de lo que hoy es Ecuador."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "Ecuador fue el primer país en reconocer los derechos de la naturaleza en su constitución.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "En 2008."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿En qué deporte ganó Jefferson Pérez la primera medalla olímpica del Ecuador?",
+      "options": [
+       "Natación",
+       "Boxeo",
+       "Halterofilia",
+       "Marcha"
+      ],
+      "correct_answer": "Marcha",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Oro en los 20 km, en Atlanta 1996."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿En qué deporte ganó Richard Carapaz el oro olímpico?",
+      "options": [
+       "Ciclismo",
+       "Fútbol",
+       "Atletismo",
+       "Tenis"
+      ],
+      "correct_answer": "Ciclismo",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "En la prueba de ruta de Tokio 2020."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué color NO está en las tres franjas de la bandera del Ecuador?",
+      "options": [
+       "Amarillo",
+       "Azul",
+       "Verde",
+       "Rojo"
+      ],
+      "correct_answer": "Verde"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué hay al norte de Quito, junto al monumento Mitad del Mundo?",
+      "options": [
+       "La frontera con Perú",
+       "La línea ecuatorial",
+       "El pueblo más alto",
+       "El río Amazonas"
+      ],
+      "correct_answer": "La línea ecuatorial",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "El monumento está a unos 240 metros de donde el GPS ubica la línea."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

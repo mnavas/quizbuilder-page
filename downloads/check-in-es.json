@@ -1,0 +1,172 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "¿Cómo estuvo tu semana?",
+  "description": "Para abrir una conversación. No es una prueba ni diagnostica nada.",
+  "show_score": "never",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "scale",
+      "prompt": "Dormí bien.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Energía",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Tuve energía para lo que tenía que hacer.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Energía",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Me sentí sin fuerzas.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Energía",
+       "values": {
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "d": 0
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Disfruté de algo.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Ánimo",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Me sentí en calma.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Ánimo",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Las preocupaciones me complicaron el día.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Ánimo",
+       "values": {
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "d": 0
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Tuve con quién hablar.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Compañía",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Pasé tiempo con gente que me agrada.",
+      "options": [
+       "Nunca",
+       "Algunos días",
+       "Casi todos los días",
+       "Todos los días"
+      ],
+      "correct_answer": {
+       "area": "Compañía",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "long_text",
+      "prompt": "¿De qué te gustaría hablar hoy?",
+      "points": 0
+     }
+    ]
+   }
+  ]
+ }
+}

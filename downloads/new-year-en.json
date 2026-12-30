@@ -1,0 +1,266 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "New Year's party",
+  "description": "Twelve questions for the wait until midnight.",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "multiple_choice",
+      "prompt": "Which country is the first to enter the new year?",
+      "options": [
+       "Australia",
+       "Japan",
+       "Kiribati",
+       "New Zealand"
+      ],
+      "correct_answer": "Kiribati",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Its Line Islands, in the Pacific, are 14 hours ahead of Greenwich."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "How many grapes do people eat at midnight in Spain?",
+      "options": [
+       "7",
+       "12",
+       "10",
+       "24"
+      ],
+      "correct_answer": "12",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "One with each stroke of the clock."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "What do people burn in the streets of Ecuador on 31 December?",
+      "options": [
+       "Dolls of the old year",
+       "Christmas trees",
+       "Calendars",
+       "Paper boats"
+      ],
+      "correct_answer": "Dolls of the old year",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "They are called años viejos."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "January is named after a Roman god with two faces. Who?",
+      "options": [
+       "Jupiter",
+       "Mars",
+       "Saturn",
+       "Janus"
+      ],
+      "correct_answer": "Janus",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "He looks at the past and at the future."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which Scottish poet gave us the words of “Auld Lang Syne”?",
+      "options": [
+       "Walter Scott",
+       "Robert Burns",
+       "Robert Louis Stevenson",
+       "Arthur Conan Doyle"
+      ],
+      "correct_answer": "Robert Burns"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "In which city does a ball of lights come down at midnight in Times Square?",
+      "options": [
+       "London",
+       "Chicago",
+       "New York",
+       "Toronto"
+      ],
+      "correct_answer": "New York"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "How many seconds are there in a day?",
+      "options": [
+       "86,400",
+       "3,600",
+       "24,000",
+       "144,000"
+      ],
+      "correct_answer": "86,400",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "24 × 60 × 60."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "In much of Latin America, what does red underwear bring on New Year's Eve?",
+      "options": [
+       "Money",
+       "Health",
+       "Travel",
+       "Love"
+      ],
+      "correct_answer": "Love",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Yellow is the one for money."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "Chinese New Year is always on 1 January.",
+      "correct_answer": "false",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "It follows the moon, and falls between 21 January and 20 February."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "How many days will the year 2028 have?",
+      "options": [
+       "364",
+       "366",
+       "365",
+       "367"
+      ],
+      "correct_answer": "366",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "It's a leap year."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Where is New Year's Eve called Hogmanay?",
+      "options": [
+       "Ireland",
+       "Norway",
+       "Scotland",
+       "Canada"
+      ],
+      "correct_answer": "Scotland"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "What do you get for walking around the block with an empty suitcase at midnight?",
+      "options": [
+       "A year of travel",
+       "A new house",
+       "A new job",
+       "Good weather"
+      ],
+      "correct_answer": "A year of travel",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "At least, that's what they say in several Latin American countries."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

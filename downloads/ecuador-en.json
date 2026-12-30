@@ -1,0 +1,315 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "How well do you know Ecuador?",
+  "description": "Fifteen questions about the country in the middle of the world.",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "multiple_choice",
+      "prompt": "Which is the highest mountain in Ecuador?",
+      "options": [
+       "Cotopaxi",
+       "Chimborazo",
+       "Cayambe",
+       "Antisana"
+      ],
+      "correct_answer": "Chimborazo",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "6,263 metres."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "The summit of Chimborazo is the point on the surface farthest from the centre of the Earth.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "The Earth is wider at the equator, so it beats Everest."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which currency does Ecuador use?",
+      "options": [
+       "The US dollar",
+       "The sucre",
+       "The peso",
+       "The sol"
+      ],
+      "correct_answer": "The US dollar",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Since 2000. Before that it was the sucre."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Where does the “Panama hat” come from?",
+      "options": [
+       "Panama",
+       "Cuba",
+       "Colombia",
+       "Ecuador"
+      ],
+      "correct_answer": "Ecuador",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "It's woven from toquilla straw. The best known come from Montecristi."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "In which year did Charles Darwin visit the Galápagos?",
+      "options": [
+       "1735",
+       "1885",
+       "1835",
+       "1905"
+      ],
+      "correct_answer": "1835"
+     },
+     {
+      "type": "true_false",
+      "prompt": "Quito was one of the first cities on the World Heritage list.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "In 1978, together with Kraków."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which thick soup, with twelve grains, is eaten in Holy Week?",
+      "options": [
+       "Locro",
+       "Fanesca",
+       "Encebollado",
+       "Sancocho"
+      ],
+      "correct_answer": "Fanesca"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "When do people drink colada morada?",
+      "options": [
+       "Around the Day of the Dead",
+       "At Christmas",
+       "At Carnival",
+       "On Independence Day"
+      ],
+      "correct_answer": "Around the Day of the Dead",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "In early November, with bread babies called guaguas de pan."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "How many provinces does Ecuador have?",
+      "options": [
+       "12",
+       "18",
+       "24",
+       "32"
+      ],
+      "correct_answer": "24"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "What is remembered on 24 May?",
+      "options": [
+       "The founding of Quito",
+       "The Battle of Pichincha",
+       "The arrival of Darwin",
+       "Labour Day"
+      ],
+      "correct_answer": "The Battle of Pichincha",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "In 1822; it sealed the independence of what is now Ecuador."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "Ecuador was the first country to recognise the rights of nature in its constitution.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "In 2008."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "In which sport did Jefferson Pérez win Ecuador's first Olympic medal?",
+      "options": [
+       "Swimming",
+       "Boxing",
+       "Weightlifting",
+       "Race walking"
+      ],
+      "correct_answer": "Race walking",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Gold in the 20 km, Atlanta 1996."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "In which sport did Richard Carapaz win Olympic gold?",
+      "options": [
+       "Cycling",
+       "Football",
+       "Athletics",
+       "Tennis"
+      ],
+      "correct_answer": "Cycling",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "In the road race at Tokyo 2020."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which colour is NOT one of the three stripes of Ecuador's flag?",
+      "options": [
+       "Yellow",
+       "Blue",
+       "Green",
+       "Red"
+      ],
+      "correct_answer": "Green"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "What is north of Quito, at a monument called Mitad del Mundo?",
+      "options": [
+       "The border with Peru",
+       "The equator",
+       "The highest town",
+       "The Amazon river"
+      ],
+      "correct_answer": "The equator",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "The monument stands about 240 metres from where GPS puts the line."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

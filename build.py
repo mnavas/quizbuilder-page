@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
-"""Writes index.html (English) and es/index.html (Spanish). Edit the texts here, then: python3 build.py"""
+"""Writes the whole website in English and Spanish: the front page (texts here), one page per use (texts in uses.py),
+the browser version (play/app.js), the quizzes in quizzes.py and sitemap.xml. Then: python3 build.py"""
 from pathlib import Path
+import html, json, re
+import quizzes
+from uses import ORDER, U, W
 
 HERE = Path(__file__).parent
 REPO = "https://github.com/mnavas/quizbuilder"
@@ -11,13 +15,14 @@ T = {
 "en": dict(
   title="QuizBuilder: questions for anything. Practise, play, test, ask",
   desc="Study for an exam, test a seminar, train your team, run a survey or a 360 review, play trivia at home. On phones, on the big screen or on paper. Free, on your own computer.",
-  nav=[("#uses", "What it's for"), ("#ways", "How it works"), ("#install", "Install"), ("pages/examples.html", "Examples"), ("#app", "App"), ("#help", "Help"), ("#support", "Support"), ("https://mnavas.github.io/", "Developer")],
+  nav=[("play/", "Try it now"), ("#uses", "What it's for"), ("#install", "Install"), ("pages/examples.html", "Examples"), ("#app", "App"), ("#help", "Help"), ("#support", "Support"), ("https://mnavas.github.io/", "Developer")],
   other=("es/", "Español", "es"),
   h1="Questions<br>for anything.<br><em>Practise, play,<br>test, ask.</em>",
   lead="Study for an exam. Play trivia with your family. Test a class or a whole company. Ask people what they think. Write the questions once and use them on phones, on the big screen or on paper.",
-  cta="Install it", cta2="Find your use",
-  facts=["Free, for as many people as you like", "Answers stay on your own computer", "Works without internet, on your own Wi-Fi", "English and Spanish"],
-  uses_h="What will you use it for?",
+  cta="Try it now, in your browser", cta2="Install the full version",
+  facts=["Free, with no limit of people", "Answers stay on your own computer", "The installed version works without internet, on your own Wi-Fi", "English and Spanish"],
+  uses_h="What will you use it for?", see="See how", go="Try it now",
+  two_h="Two ways to use it", two_=[("In your browser, now", "Practise, play in teams on the TV, pass a tablet around, print, or send a quiz as a link. Nothing to install.", "Open it"), ("On your computer, for everybody's phone", "Every phone is a buzzer or an answer sheet. Results by name, groups, paper read from a photo, sound and pictures. Half an hour to set up.", "Install it")],
   uses=[
     ("Study for an exam", "University admission, GRE, SAT, a driving licence, a language. Build your own question bank, or have an AI write one with the <a href='{R}pages/examples.html#ai'>guide here</a>. Random questions each time, every answer explained, and offline on your phone.", "Exam questions aren't included: you bring or write them.", "admission-practice", "Try 10 questions"),
     ("Trivia night", "The TV shows the question and every phone is a buzzer. Points for being right and for being fast, a podium at the end. For the family, a bar, or a night with friends.", "", "trivia-night", "Get 3 rounds"),
@@ -76,13 +81,14 @@ T = {
 "es": dict(
   title="QuizBuilder: preguntas para todo. Practicar, jugar, evaluar, preguntar",
   desc="Estudia para un examen, evalúa un seminario, capacita a tu equipo, haz una encuesta o una evaluación 360, juega trivia en casa. En teléfonos, en la pantalla grande o en papel. Gratis, en tu propia computadora.",
-  nav=[("#uses", "Para qué sirve"), ("#ways", "Cómo funciona"), ("#install", "Instalar"), ("pages/examples.html", "Ejemplos"), ("#app", "App"), ("#help", "Ayuda"), ("#support", "Apoyar"), ("https://mnavas.github.io/", "Desarrollador")],
+  nav=[("es/play/", "Pruébalo ya"), ("#uses", "Para qué sirve"), ("#install", "Instalar"), ("pages/examples.html", "Ejemplos"), ("#app", "App"), ("#help", "Ayuda"), ("#support", "Apoyar"), ("https://mnavas.github.io/", "Desarrollador")],
   other=("", "English", "en"),
   h1="Preguntas<br>para todo.<br><em>Practicar, jugar,<br>evaluar, opinar.</em>",
   lead="Estudia para un examen. Juega trivia con tu familia. Evalúa a un curso o a toda una empresa. Pregunta qué opina la gente. Escribe las preguntas una vez y úsalas en teléfonos, en la pantalla grande o en papel.",
-  cta="Instalar", cta2="Encuentra tu uso",
-  facts=["Gratis, para cuantas personas quieras", "Las respuestas se quedan en tu computadora", "Funciona sin internet, en tu propia red Wi-Fi", "En español e inglés"],
-  uses_h="¿Para qué lo vas a usar?",
+  cta="Pruébalo ya, en tu navegador", cta2="Instalar la versión completa",
+  facts=["Gratis y sin límite de personas", "Las respuestas se quedan en tu computadora", "La versión instalada funciona sin internet, en tu propia red Wi-Fi", "En español e inglés"],
+  uses_h="¿Para qué lo vas a usar?", see="Mira cómo", go="Pruébalo ya",
+  two_h="Dos formas de usarlo", two_=[("En tu navegador, ahora", "Practica, jueguen por equipos en la tele, pasa una tablet de mano en mano, imprime o envía un cuestionario como enlace. Sin instalar nada.", "Abrirlo"), ("En tu computadora, para el teléfono de todos", "Cada teléfono es un botón o una hoja de respuestas. Resultados por nombre, grupos, papel leído con una foto, sonido e imágenes. Media hora para instalarlo.", "Instalarlo")],
   uses=[
     ("Estudiar para un examen", "Admisión a la universidad, GRE, SAT, licencia de conducir, un idioma. Arma tu propio banco de preguntas, o pide a una IA que lo escriba con <a href='{R}pages/examples.html#ai'>esta guía (en inglés)</a>. Preguntas al azar cada vez, cada respuesta explicada, y sin internet en tu teléfono.", "No incluye preguntas de exámenes: las traes o las escribes tú.", "admission-practice", "Prueba 10 preguntas"),
     ("Noche de trivia", "La tele muestra la pregunta y cada teléfono es un botón. Puntos por acertar y por ser rápido, y un podio al final. Para la familia, un bar o una noche con amigos.", "", "trivia-night", "Descarga 3 rondas"),
@@ -161,7 +167,8 @@ nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--ink2);text-decoration
 .row{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{background:var(--honey);color:var(--ink)}.hero .btn.o{background:none;color:#fff;border-color:rgb(255 255 255/.3)}
 .facts{list-style:none;padding:0;margin-top:28px;color:#b9b0a5;font-size:.95rem}.facts li::before{content:'✓ ';color:#ffb638}
 .pair{position:relative;min-height:430px}.pair .s{border-radius:14px;width:88%;box-shadow:0 20px 50px rgb(0 0 0/.5)}.pair .p{position:absolute;right:0;top:70px;width:46%;border-radius:22px;border:6px solid #000;box-shadow:0 20px 50px rgb(0 0 0/.6)}
-.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.uses article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--honey);border-radius:16px;padding:22px;display:flex;flex-direction:column}.uses article:nth-child(3n+2){border-top-color:var(--teal)}.uses article:nth-child(3n){border-top-color:#7c5cff}.uses p{color:var(--ink2)}.uses .but{font-size:.92rem;margin-top:.7em;padding-left:12px;border-left:3px solid var(--line)}.get{margin-top:auto;padding-top:14px;font-weight:700;text-decoration:none}.get:hover{text-decoration:underline}
+.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.uses article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--honey);border-radius:16px;padding:22px;display:flex;flex-direction:column}.uses article:nth-child(3n+2){border-top-color:var(--teal)}.uses article:nth-child(3n){border-top-color:#7c5cff}.uses p{color:var(--ink2)}.uses .but{font-size:.92rem;margin-top:.7em;padding-left:12px;border-left:3px solid var(--line)}.uses h3 a{color:inherit;text-decoration:none}.uses h3 a:hover{text-decoration:underline}.uses .get{margin-top:auto;padding-top:14px;font-weight:700;display:flex;gap:20px}.get a{padding:4px 0}
+.use .s{justify-self:center;border-radius:14px;box-shadow:0 20px 50px rgb(0 0 0/.5);max-height:420px;object-fit:cover;object-position:top}.hero.use h1{font-size:clamp(2.1rem,4.6vw,3.3rem)}.cols ol{padding-left:1.3em}.sample{list-style:none;padding:0!important}.sample li{border-left:3px solid var(--honey);padding-left:14px;margin-bottom:1em}.sample span{display:block;color:var(--ink2)}.chips a{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 16px;text-decoration:none;color:var(--ink)}.chips a:hover{border-color:var(--deep)}.cols h2{font-size:clamp(1.4rem,3vw,1.9rem)}.cols .btn{margin-top:4px}
 .trio{display:grid;grid-template-columns:1.45fr .55fr 1.35fr;gap:20px;margin-top:36px;align-items:start}.trio img{border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgb(60 40 10/.1)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;border-top:3px solid var(--honey);padding-top:14px}.steps li::before{content:counter(s);font:700 1rem 'Bricolage Grotesque';color:var(--deep)}.steps p{color:var(--ink2)}
 .shot{border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgb(60 40 10/.1);margin-top:40px;width:100%}
@@ -180,6 +187,81 @@ dialog{border:0;border-radius:18px;padding:26px;max-width:340px;text-align:cente
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
 
+BASE = "https://mnavas.github.io/quizbuilder-page/"
+CARDS = ["exam", "trivia", "course", "company", "r360", "questionnaire", "teacher", "party", "survey"]   # same order as `uses` above
+where = lambda l, k: f"es/para/{U[k]['es']['slug']}.html" if l == "es" else f"for/{U[k]['en']['slug']}.html"
+path = lambda l, k, R="": R + where(l, k)
+playing = lambda l, k: f"{'es/' if l == 'es' else ''}play/?q={U[k]['q']}&amp;as={U[k]['way']}"
+
+def card(l, i, name, text, note, t):
+    k, R = CARDS[i], "" if l == "en" else "../"
+    return (f'<article><h3><a href="{path(l, k, R)}">{name}</a></h3><p>{text}</p>' + (f'<p class="but">{note}</p>' if note else "")
+            + f'<p class="get"><a href="{R}{playing(l, k)}">{t["go"]}</a><a href="{path(l, k, R)}">{t["see"]}</a></p></article>')
+
+def head(l, title, desc, here, en, es, image, R, extra=""):
+    e = html.escape
+    return f"""<!DOCTYPE html>
+<html lang="{l}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{BASE}assets/{image}-{l}.jpg"><meta property="og:url" content="{BASE}{here}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{BASE}{here}"><link rel="alternate" hreflang="en" href="{BASE}{en}"><link rel="alternate" hreflang="es" href="{BASE}{es}"><link rel="alternate" hreflang="x-default" href="{BASE}{en}">
+<link rel="icon" type="image/png" href="{R}icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>{CSS}</style>{extra}
+</head>
+<body>
+"""
+
+def top(l, R, other):
+    home = R + ("es/" if l == "es" else "") or "./"
+    names = dict(en=("Try it now", "Uses", "Install", "Developer", "Español"), es=("Pruébalo ya", "Usos", "Instalar", "Desarrollador", "English"))[l]
+    return f"""<header><div class="w"><a class="brand" href="{home}"><img src="{R}icon.png" alt="">Quiz<b style="margin-left:-10px">Builder</b></a>
+<nav><a href="{home}play/">{names[0]}</a><a href="{home}#uses">{names[1]}</a><a href="{home}#install">{names[2]}</a><a href="https://mnavas.github.io/">{names[3]}</a></nav><a class="lang" lang="{'en' if l == 'es' else 'es'}" href="{R}{other}" style="text-decoration:none">{names[4]}</a></div></header>
+"""
+
+def foot(l, R):
+    t = T[l]
+    return f"""<footer><div class="w"><span>{t['foot']}</span><a href="{REPO}">{t['code']}</a><a href="{REPO}/issues">{t['issues']}</a><a href="{R}LICENSE">{t['lic']}</a></div></footer>
+</body>
+</html>
+"""
+
+def samples(l, name):
+    data = json.loads((HERE / "downloads" / f"{name}-{l}.json").read_text(encoding="utf-8"))["test"]
+    qs = [q for b in data["blocks"] for q in b["questions"]]
+    pick = [q for q in qs if q["type"] != "long_text"][:3]
+    tf = ["Verdadero", "Falso"] if l == "es" else ["True", "False"]
+    return "".join(f"<li><b>{html.escape(q['prompt'])}</b><span>{' · '.join(html.escape(o) for o in q.get('options') or tf)}</span></li>" for q in pick)
+
+def use_page(l, k):
+    u, t, w = U[k], U[k][l], W[l]
+    R = "../../" if l == "es" else "../"
+    li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
+    play = R + playing(l, k); own = f"{R}{'es/' if l == 'es' else ''}play/#own"
+    first, second = (f'<a class="btn" href="{own}">{w["own"]}</a>', f'<a class="btn o" href="{play}">{t["try_"]}</a>') if k == "kahoot" else (f'<a class="btn" href="{play}">{t["try_"]}</a>', f'<a class="btn o" href="{own}">{w["own"]}</a>')
+    return (head(l, t["title"], t["desc"], where(l, k), where("en", k), where("es", k), u["img"], R) + "<!-- Written by build.py from uses.py -->\n" + top(l, R, where("en" if l == "es" else "es", k))
+        + f"""<section class="hero use"><div class="w"><div><h1>{t['h1']}</h1><p>{t['lead']}</p><div class="row">{first}{second}</div><ul class="facts"><li>{w['nothing']}</li></ul></div>
+<img class="s" src="{R}assets/{u['img']}-{l}.jpg" alt="{html.escape(t['name'])}"></div></section>
+<section><div class="w"><div class="cols" style="margin-top:0"><div><h2>{w['now']}</h2><ol>{li(t['now'])}</ol></div><div><h2>{w['full']}</h2><p>{w['full_p']}</p><ul>{li(t['full'])}</ul><p><a href="{R}{'es/' if l == 'es' else ''}#install">{w['install']} →</a></p></div></div></div></section>
+<section class="white"><div class="w"><div class="cols" style="margin-top:0"><div><h3>{w['sample']}</h3><ul class="sample">{samples(l, u['q'])}</ul><p><a href="{play}">{t['try_']} →</a></p></div><div><h3>{w['know']}</h3><ul>{li(t['know'])}</ul></div></div></div></section>
+<section><div class="w"><h3>{w['others']}</h3><p class="row chips">{''.join(f'<a href="{R}{where(l, o)}">{U[o][l]["name"]}</a>' for o in ORDER if o != k)}</p></div></section>
+""" + foot(l, R))
+
+def play_page(l):
+    R = "../../" if l == "es" else "../"
+    title, desc = {"en": ("Practise, play in teams, ask or print: a quiz in your browser, free", "Use ready-made quizzes or paste your own questions. Play on the TV, practise, pass a tablet around, print, or send it as a link. No account, nothing to install."),
+                   "es": ("Practica, juega en equipos, pregunta o imprime: cuestionarios en tu navegador, gratis", "Usa cuestionarios listos o pega tus preguntas. Jueguen en la tele, practica, pasa una tablet, imprime o envíalo como enlace. Sin cuenta y sin instalar nada.")}[l]
+    here = lambda x: "es/play/" if x == "es" else "play/"
+    no = {"en": "This page needs JavaScript, or your browser is too old. Try an up-to-date Firefox, Chrome, Edge or Safari.", "es": "Esta página necesita JavaScript, o tu navegador es muy antiguo. Prueba con Firefox, Chrome, Edge o Safari actualizados."}[l]
+    return head(l, title, desc, here(l), "play/", "es/play/", "live", R, f'<link rel="stylesheet" href="{R}play/play.css">') + top(l, R, here("en" if l == "es" else "es")) + f"""<main id="app" class="w"><p class="lead">{no}</p></main>
+<script type="module" src="{R}play/app.js"></script>
+""" + foot(l, R)
+
+quizzes.write(HERE / "downloads")
+
 def page(l):
     t = T[l]; R = "" if l == "en" else "../"
     link = lambda h: h if h.startswith(("#", "http")) else R + h
@@ -193,7 +275,7 @@ def page(l):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{t['title']}</title><meta name="description" content="{t['desc']}">
 <meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['desc']}"><meta property="og:image" content="{base}assets/live-{l}.jpg">
-<link rel="alternate" hreflang="en" href="{base}"><link rel="alternate" hreflang="es" href="{base}es/">
+<meta property="og:url" content="{base}{'es/' if l == 'es' else ''}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="{base}{'es/' if l == 'es' else ''}"><link rel="alternate" hreflang="en" href="{base}"><link rel="alternate" hreflang="es" href="{base}es/"><link rel="alternate" hreflang="x-default" href="{base}">
 <link rel="icon" type="image/png" href="{R}icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
@@ -205,26 +287,29 @@ def page(l):
 <nav>{''.join(f'<a href="{link(h)}">{x}</a>' for h, x in t['nav'])}</nav><a class="lang" lang="{t['other'][2]}" href="{R}{t['other'][0] or './'}" style="text-decoration:none">{t['other'][1]}</a></div></header>
 
 <section class="hero"><div class="w"><div><h1>{t['h1']}</h1><p>{t['lead']}</p>
-<div class="row"><a class="btn" href="#install">{t['cta']}</a><a class="btn o" href="#uses">{t['cta2']}</a></div>
+<div class="row"><a class="btn" href="play/">{t['cta']}</a><a class="btn o" href="#install">{t['cta2']}</a></div>
 <ul class="facts">{''.join(f'<li>{x}</li>' for x in t['facts'])}</ul></div>
 <div class="pair">{img('live', t['cards'][0][1], 's', False)}{img('buzz', t['cards'][1][1], 'p', False)}</div></div></section>
 
 <section id="uses"><i id="features"></i><div class="w"><h2>{t['uses_h']}</h2>
-<div class="uses">{''.join(f'<article><h3>{a}</h3><p>{b.replace("{R}", R)}</p>' + (f'<p class="but">{n}</p>' if n else '') + (f'<a class="get" href="{R}downloads/{f}-{l}.json" download>{g} ↓</a>' if f else '') + '</article>' for a, b, n, f, g in t['uses'])}</div>
+<div class="uses">{''.join(card(l, i, a, b.replace("{R}", R), n, t) for i, (a, b, n, *_) in enumerate(t['uses']))}</div>
+<p style="margin-top:22px"><a href="{path(l, 'kahoot', R)}">{U['kahoot'][l]['name']} →</a></p>
 <p class="small">{t['inside'].replace('{R}', R)}</p></div></section>
 
-<section class="white" id="ways"><div class="w"><h2>{t['ways']}</h2>
+<section class="white" id="two"><div class="w"><h2>{t['two_h']}</h2><div class="cols" style="margin-top:0">{''.join(f'<div class="card"><h3>{a}</h3><p>{b}</p><a class="btn{" o" if k else ""}" href="{"#install" if k else "play/"}">{c}</a></div>' for k, (a, b, c) in enumerate(t['two_']))}</div></div></section>
+
+<section id="ways"><div class="w"><h2>{t['ways']}</h2>
 <div class="two">{''.join(f'<figure>{img(n, a)}<figcaption><h3>{a}</h3><p>{b}</p></figcaption></figure>' for n, a, b in t['cards'])}</div>
 </div></section>
 
-<section id="how"><div class="w"><h2>{t['how']}</h2>
+<section class="white" id="how"><div class="w"><h2>{t['how']}</h2>
 <ol class="steps">{''.join(f'<li><h3>{a}</h3><p>{b}</p></li>' for a, b in t['steps'])}</ol>
 <p class="note">{t['honest']}</p><div class="trio">{img('sheet', t['cap_sheet'])}{img('phone', t['cap_phone'])}{img('paper', t['how'])}</div></div></section>
 
-<section class="white"><div class="w"><div class="cols" style="margin-top:0"><div><h3>{t['more']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['list_'])}</ul></div><div><h3>{t['not_']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['nots'])}</ul></div></div></div></section>
+<section><div class="w"><div class="cols" style="margin-top:0"><div><h3>{t['more']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['list_'])}</ul></div><div><h3>{t['not_']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['nots'])}</ul></div></div></div></section>
 
-<section id="install"><i id="deploy"></i><div class="w"><h2>{t['install']}</h2><p>{t['install_sub']}</p>
-<div class="three" style="--paper:#fff"><div class="card"><h3>Windows</h3>{steps(t['win'])}</div>
+<section class="white" id="install"><i id="deploy"></i><div class="w"><h2>{t['install']}</h2><p>{t['install_sub']}</p>
+<div class="three"><div class="card"><h3>Windows</h3>{steps(t['win'])}</div>
 <div class="card"><h3>Mac</h3>{steps(t['mac'], cmd('curl -fsSL https://github.com/mnavas/quizbuilder/archive/main.tar.gz | tar xz &amp;&amp; cd quizbuilder-main &amp;&amp; ./quizbuilder install'))}</div>
 <div class="card"><h3>Linux</h3>{steps(t['lin'], cmd('git clone https://github.com/mnavas/quizbuilder.git' + chr(10) + 'cd quizbuilder' + chr(10) + './quizbuilder install'))}</div></div>
 <p class="small">{t['after'].replace('{R}', R)}</p></div></section>
@@ -244,7 +329,11 @@ def page(l):
 </html>
 """
 
-(HERE / "es").mkdir(exist_ok=True)
-(HERE / "index.html").write_text(page("en"), encoding="utf-8")
-(HERE / "es" / "index.html").write_text(page("es"), encoding="utf-8")
-print("index.html and es/index.html written")
+files = {"index.html": page("en"), "es/index.html": page("es"), "play/index.html": play_page("en"), "es/play/index.html": play_page("es"),
+         **{where(l, k): use_page(l, k) for k in ORDER for l in ("en", "es")}}
+for name, text in files.items():
+    (HERE / name).parent.mkdir(parents=True, exist_ok=True)
+    (HERE / name).write_text(text, encoding="utf-8")
+urls = [re.sub(r"index\.html$", "", n) for n in files] + ["pages/install.html", "pages/examples.html", "pages/app.html", "articles/naruto-trivia-live-game.html"]
+(HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+print(len(files), "pages and sitemap.xml written")

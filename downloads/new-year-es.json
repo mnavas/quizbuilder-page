@@ -1,0 +1,266 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "Fiesta de fin de año",
+  "description": "Doce preguntas para esperar la medianoche.",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué país es el primero en recibir el año nuevo?",
+      "options": [
+       "Australia",
+       "Japón",
+       "Kiribati",
+       "Nueva Zelanda"
+      ],
+      "correct_answer": "Kiribati",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Sus islas de la Línea, en el Pacífico, van 14 horas por delante de Greenwich."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuántas uvas se comen a medianoche en España?",
+      "options": [
+       "7",
+       "12",
+       "10",
+       "24"
+      ],
+      "correct_answer": "12",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Una con cada campanada."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué se quema en las calles del Ecuador el 31 de diciembre?",
+      "options": [
+       "Los años viejos",
+       "Los árboles de Navidad",
+       "Los calendarios",
+       "Barcos de papel"
+      ],
+      "correct_answer": "Los años viejos",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Son muñecos que representan el año que se va."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Enero viene de un dios romano de dos caras. ¿Cuál?",
+      "options": [
+       "Júpiter",
+       "Marte",
+       "Saturno",
+       "Jano"
+      ],
+      "correct_answer": "Jano",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Mira al pasado y al futuro."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué poeta escocés nos dejó la letra de «Auld Lang Syne»?",
+      "options": [
+       "Walter Scott",
+       "Robert Burns",
+       "Robert Louis Stevenson",
+       "Arthur Conan Doyle"
+      ],
+      "correct_answer": "Robert Burns"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿En qué ciudad baja una bola de luces a medianoche, en Times Square?",
+      "options": [
+       "Londres",
+       "Chicago",
+       "Nueva York",
+       "Toronto"
+      ],
+      "correct_answer": "Nueva York"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuántos segundos tiene un día?",
+      "options": [
+       "86.400",
+       "3.600",
+       "24.000",
+       "144.000"
+      ],
+      "correct_answer": "86.400",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "24 × 60 × 60."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "En buena parte de América Latina, ¿qué trae la ropa interior roja en fin de año?",
+      "options": [
+       "Dinero",
+       "Salud",
+       "Viajes",
+       "Amor"
+      ],
+      "correct_answer": "Amor",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "La amarilla es la del dinero."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "El Año Nuevo chino es siempre el 1 de enero.",
+      "correct_answer": "false",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Sigue a la luna y cae entre el 21 de enero y el 20 de febrero."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Cuántos días tendrá el año 2028?",
+      "options": [
+       "364",
+       "366",
+       "365",
+       "367"
+      ],
+      "correct_answer": "366",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Es bisiesto."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Dónde se llama Hogmanay a la fiesta de fin de año?",
+      "options": [
+       "Irlanda",
+       "Noruega",
+       "Escocia",
+       "Canadá"
+      ],
+      "correct_answer": "Escocia"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "¿Qué consigues si das la vuelta a la manzana con una maleta vacía a medianoche?",
+      "options": [
+       "Un año de viajes",
+       "Una casa nueva",
+       "Un trabajo nuevo",
+       "Buen clima"
+      ],
+      "correct_answer": "Un año de viajes",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Al menos eso se dice en varios países de América Latina."
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

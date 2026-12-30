@@ -1,0 +1,172 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "How has your week been?",
+  "description": "To open a conversation. It isn't a test and it doesn't diagnose anything.",
+  "show_score": "never",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "scale",
+      "prompt": "I slept well.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Energy",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "I had energy for what I had to do.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Energy",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "I felt worn out.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Energy",
+       "values": {
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "d": 0
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "I enjoyed something.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Mood",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "I felt calm.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Mood",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "Worries got in the way of my day.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Mood",
+       "values": {
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "d": 0
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "I had somebody to talk to.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Company",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "scale",
+      "prompt": "I spent time with people I like.",
+      "options": [
+       "Never",
+       "Some days",
+       "Most days",
+       "Every day"
+      ],
+      "correct_answer": {
+       "area": "Company",
+       "values": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3
+       }
+      }
+     },
+     {
+      "type": "long_text",
+      "prompt": "What would you like to talk about today?",
+      "points": 0
+     }
+    ]
+   }
+  ]
+ }
+}

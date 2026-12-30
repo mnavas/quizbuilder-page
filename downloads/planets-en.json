@@ -1,0 +1,196 @@
+{
+ "quizbuilder_version": "1",
+ "test": {
+  "title": "The solar system",
+  "description": "Twelve questions for a class.",
+  "blocks": [
+   {
+    "title": null,
+    "questions": [
+     {
+      "type": "multiple_choice",
+      "prompt": "How many planets go around the Sun?",
+      "options": [
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      "correct_answer": "8",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Pluto has been a dwarf planet since 2006."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "true_false",
+      "prompt": "The Sun is a star.",
+      "correct_answer": "true",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "It looks bigger than the others because it's much closer."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which planet is closest to the Sun?",
+      "options": [
+       "Mercury",
+       "Venus",
+       "Mars",
+       "Earth"
+      ],
+      "correct_answer": "Mercury"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which planet is the hottest?",
+      "options": [
+       "Mercury",
+       "Venus",
+       "Mars",
+       "Jupiter"
+      ],
+      "correct_answer": "Venus",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Its thick air keeps the heat in, so it beats Mercury."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which one is called the red planet?",
+      "options": [
+       "Jupiter",
+       "Saturn",
+       "Mars",
+       "Neptune"
+      ],
+      "correct_answer": "Mars",
+      "explanation_json": {
+       "type": "doc",
+       "content": [
+        {
+         "type": "paragraph",
+         "content": [
+          {
+           "type": "text",
+           "text": "Its dust is full of rust."
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which planet is the largest?",
+      "options": [
+       "Saturn",
+       "Earth",
+       "Uranus",
+       "Jupiter"
+      ],
+      "correct_answer": "Jupiter"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which planet has rings you can see with a small telescope?",
+      "options": [
+       "Saturn",
+       "Mars",
+       "Venus",
+       "Mercury"
+      ],
+      "correct_answer": "Saturn"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "How many moons does the Earth have?",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "None"
+      ],
+      "correct_answer": "1"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "About how long does the Earth take to go around the Sun?",
+      "options": [
+       "24 hours",
+       "28 days",
+       "365 days",
+       "100 days"
+      ],
+      "correct_answer": "365 days"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "What gives us day and night?",
+      "options": [
+       "The Earth turns on itself",
+       "The Sun moves around us",
+       "The Moon covers the Sun",
+       "Clouds"
+      ],
+      "correct_answer": "The Earth turns on itself"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "About how long does sunlight take to reach us?",
+      "options": [
+       "1 second",
+       "8 hours",
+       "1 day",
+       "8 minutes"
+      ],
+      "correct_answer": "8 minutes"
+     },
+     {
+      "type": "multiple_choice",
+      "prompt": "Which planet is the farthest from the Sun?",
+      "options": [
+       "Uranus",
+       "Neptune",
+       "Saturn",
+       "Jupiter"
+      ],
+      "correct_answer": "Neptune"
+     }
+    ]
+   }
+  ]
+ }
+}
