@@ -6691,7 +6691,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "What is the name of the organization founded by Sasuke after the Fourth Great Ninja War?"
+                      "text": "What is the name of the organization founded by Sasuke after the death of Itachi?"
                     }
                   ]
                 }
@@ -7398,7 +7398,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Who is the adoptive mother of Itachi and Sasuke?"
+                      "text": "Who is the mother of Itachi and Sasuke?"
                     }
                   ]
                 }
@@ -9191,7 +9191,7 @@
                 }
               }
             ],
-            "correct_answer": "a",
+            "correct_answer": "c",
             "tags": [
               "pain",
               "sacrifice",
@@ -10719,103 +10719,7 @@
       {
         "title": "Question 107",
         "context_json": null,
-        "questions": [
-          {
-            "type": "multiple_choice",
-            "points": 1,
-            "review_required": false,
-            "prompt_json": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Who is the legendary blind ninja from the Hidden Leaf Village?"
-                    }
-                  ]
-                }
-              ]
-            },
-            "options_json": [
-              {
-                "id": "a",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Shino Aburame"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "id": "b",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Ao"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "id": "c",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Fukaku"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "id": "d",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Ibiki Morino"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              }
-            ],
-            "correct_answer": "d",
-            "tags": [
-              "blind ninja",
-              "ibiki",
-              "hard"
-            ]
-          }
-        ]
+        "questions": []
       },
       {
         "title": "Question 108",
@@ -10909,7 +10813,7 @@
                 }
               }
             ],
-            "correct_answer": "c",
+            "correct_answer": "a",
             "tags": [
               "yagura",
               "tailed beast",
@@ -14235,7 +14139,7 @@
                       "content": [
                         {
                           "type": "text",
-                          "text": "Gai's father"
+                          "text": "Neji Hyuga"
                         }
                       ]
                     }
@@ -17838,7 +17742,7 @@
                       "content": [
                         {
                           "type": "text",
-                          "text": "Mū"
+                          "text": "Kitsuchi"
                         }
                       ]
                     }
@@ -20304,7 +20208,7 @@
                 }
               }
             ],
-            "correct_answer": "d",
+            "correct_answer": "c",
             "tags": [
               "kakashi",
               "body flicker",
@@ -20316,103 +20220,7 @@
       {
         "title": "Question 202",
         "context_json": null,
-        "questions": [
-          {
-            "type": "multiple_choice",
-            "points": 1,
-            "review_required": false,
-            "prompt_json": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "What is the name of the technique used by Sakura to create a clone made of her own blood for tracking?"
-                    }
-                  ]
-                }
-              ]
-            },
-            "options_json": [
-              {
-                "id": "a",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Medical Clone Jutsu"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "id": "b",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Chakra Scalpel Clone"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "id": "c",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Sakura's Clone"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "id": "d",
-                "content_json": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Blood Clone Jutsu"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              }
-            ],
-            "correct_answer": "d",
-            "tags": [
-              "sakura",
-              "clone",
-              "hard"
-            ]
-          }
-        ]
+        "questions": []
       },
       {
         "title": "Question 203",

@@ -1597,7 +1597,7 @@
                       "content": [
                         {
                           "type": "text",
-                          "text": "All of the above"
+                          "text": "Alcohol"
                         }
                       ]
                     }
@@ -1614,7 +1614,7 @@
                       "content": [
                         {
                           "type": "text",
-                          "text": "Alcohol"
+                          "text": "All of the above"
                         }
                       ]
                     }
@@ -1622,7 +1622,7 @@
                 }
               }
             ],
-            "correct_answer": "C",
+            "correct_answer": "D",
             "explanation_json": null,
             "media_ref": null,
             "points": 1,
