@@ -9,34 +9,50 @@ DOCKER = "https://www.docker.com/products/docker-desktop/"
 
 T = {
 "en": dict(
-  title="QuizBuilder: tests graded by your phone, without internet",
-  desc="Free for teachers. Write or paste a test, give it on paper, on screens or as a live game, and get the grades. Runs on your own computer, without internet.",
-  nav=[("#how", "How it works"), ("#install", "Install"), ("pages/examples.html", "Examples"), ("#app", "App"), ("#help", "Help"), ("#support", "Support"), ("https://mnavas.github.io/", "Developer")],
+  title="QuizBuilder: questions for anything. Practise, play, test, ask",
+  desc="Study for an exam, test a seminar, train your team, run a survey or a 360 review, play trivia at home. On phones, on the big screen or on paper. Free, on your own computer.",
+  nav=[("#uses", "What it's for"), ("#ways", "How it works"), ("#install", "Install"), ("pages/examples.html", "Examples"), ("#app", "App"), ("#help", "Help"), ("#support", "Support"), ("https://mnavas.github.io/", "Developer")],
   other=("es/", "Español", "es"),
-  h1="From a list of questions<br>to finished grades.<br><em>Without internet.</em>",
-  lead="Give your test on paper and grade it with your phone. Or on screens, or as a live game. Free, on your own computer.",
-  cta="Install it", cta2="See how it works",
-  facts=["Free, for any number of students", "Names and grades stay on your computer", "English and Spanish"],
-  how="A test on paper, start to finish",
+  h1="Questions<br>for anything.<br><em>Practise, play,<br>test, ask.</em>",
+  lead="Study for an exam. Play trivia with your family. Test a class or a whole company. Ask people what they think. Write the questions once and use them on phones, on the big screen or on paper.",
+  cta="Install it", cta2="Find your use",
+  facts=["Free, for as many people as you like", "Answers stay on your own computer", "Works without internet, on your own Wi-Fi", "English and Spanish"],
+  uses_h="What will you use it for?",
+  uses=[
+    ("Study for an exam", "University admission, GRE, SAT, a driving licence, a language. Build your own question bank, or have an AI write one with the <a href='{R}pages/examples.html#ai'>guide here</a>. Random questions each time, every answer explained, and offline on your phone.", "Exam questions aren't included: you bring or write them.", "admission-practice", "Try 10 questions"),
+    ("Trivia night", "The TV shows the question and every phone is a buzzer. Points for being right and for being fast, a podium at the end. For the family, a bar, or a night with friends.", "", "trivia-night", "Get 3 rounds"),
+    ("Courses and seminars", "Find out in a minute whether the room followed you. Give the final test by link or on paper, and ask at the end how it went.", "", "course-feedback", "Get the feedback form"),
+    ("Your company", "Inductions, safety, product knowledge, skills tests for hiring. And the live quiz at the team meeting, without paying a subscription for it.", "", "safety-induction", "Get a safety induction"),
+    ("360 reviews and surveys", "Questions where nobody is wrong. Answers are added up by area, like teamwork or leadership, and names are optional.", "One form for each person reviewed. It doesn't separate their own view from the others'.", "review-360", "Get a 360 review"),
+    ("Psychologists and interviewers", "Your own questionnaire, answered on their phone, on paper that you photograph, or by you as you talk. Each scale is added up, reversed items too.", "It adds up; it doesn't interpret or compare with a norm. Use questionnaires you have the right to use.", "", ""),
+    ("Teachers who want them to want to", "A race against the clock on the projector, spelling bees with sound, different questions each time, practice at home. Homeschooling too. And when it has to be paper, your phone grades it.", "", "", ""),
+    ("Parties and groups", "How well do you know the couple? Weddings, birthdays, farewells, youth groups, book clubs, icebreakers at an event.", "", "how-well-do-you-know", "Get the party game"),
+    ("Clubs, NGOs and research", "Olympiads and contests, museum and library quizzes, team surveys, field questionnaires on paper where there's no signal. The answers come out as a spreadsheet.", "", "team-survey", "Get a team survey"),
+  ],
+  inside="The seven examples are also inside QuizBuilder, under <b>Tests → Examples</b>. There is <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> and <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a> trivia too, <a href='{R}downloads/Kanji_for_taveling.json'>kanji for travelling</a> and a <a href='{R}downloads/spelling-bee-example.zip'>spelling bee with sound</a>. To open a file: Tests → Import.",
+  how="On paper, read by your phone",
   steps=[
     ("Write it, or paste it", "Copy a test you already have in Word or a PDF. Put an asterisk before each right answer and it becomes questions."),
-    ("Print it", "One answer sheet per student, with their name on it. Up to four versions, with everything in a different order."),
+    ("Print it", "One answer sheet per person, with a name or without. Up to four versions, with everything in a different order."),
     ("Photograph the sheets", "Point your phone at the code on your screen; there's no app to install. One photo per sheet, and the grade appears."),
-    ("Done", "The grades are in your class's grade book, on your school's scale, ready to download as a spreadsheet."),
+    ("Done", "Grades by name in your group's grade book, or totals by area for a questionnaire. Ready to download as a spreadsheet."),
   ],
   honest="<b>It doesn't guess.</b> When a mark isn't clear, you see that piece of the photo and you decide. The reading happens on your own computer, not on a website.",
   cap_sheet="The answer sheet, as your phone sees it", cap_phone="Your phone, a moment later",
-  ways="The same test, other ways",
+  ways="Write it once, use it any way",
   cards=[
-    ("live", "Live, on the projector", "Students join with a PIN and answer on their phones, against the clock."),
-    ("student", "On their own device", "With a link or a short code. If the connection drops, they carry on where they were. Essays wait for you to grade."),
+    ("live", "Play it live", "Everybody joins with a PIN and answers on their phone, against the clock. For a TV, a projector or a meeting room."),
+    ("buzz", "Every phone is a button", "Nothing to install: they open the address or scan the code."),
+    ("results", "Ask, and see the whole picture", "Totals by area, how many chose each answer, and every comment in one place."),
+    ("opinion", "Answered by link", "Tests and surveys, with a short code. If the connection drops, they carry on where they were."),
   ],
   more="Also",
   list_=["Checkboxes, true or false, short answers with several spellings, essays, reading passages", "Pictures, recordings, video and formulas",
-    "Time limits, opening hours, one code per student", "Random questions for each student", "Which questions most of the class got wrong",
+    "Paste questions from Word or a PDF, or bring a spreadsheet", "Time limits, opening hours, one code per person", "Random questions for each person", "Which questions most people got wrong", "Groups with a grade book, by name",
     "Correct the answer key and grades already given are corrected too", "A backup of everything in one file"],
   not_="What to know first",
-  nots=["One computer has to run it: the school's or yours. Phones and other computers use it over the same Wi-Fi.",
+  nots=["One computer has to run it: yours, or your school's or company's. Phones and other computers use it over the same Wi-Fi. For people in other places it needs a server.",
+    "Live games play multiple choice and true or false. Surveys are answered by link or on paper.",
     "Answer sheets hold up to 100 questions with up to 5 options. Written answers are graded by you.",
     "Grading by photo is new. It was tested on printed pages and about 2,000 simulated answers. Check a few sheets by hand the first time, and <a href='" + MAIL + "QuizBuilder'>tell me how it went</a>."],
   install="Install it", install_sub="About half an hour the first time, most of it downloading.",
@@ -47,45 +63,61 @@ T = {
   lin=["In a terminal (it offers to install Docker):"],
   copy="Copy", copied="Copied",
   after="Windows 10 or 11, Mac or Linux; 8 GB of memory is comfortable. Later, in the same folder: <code>quizbuilder start</code>, <code>stop</code>, <code>backup</code> and <code>update</code> (with <code>./</code> in front on Mac and Linux). <a href='{R}pages/install.html'>Step by step</a>.",
-  app="To practise at home, offline", app_p="With the Android app, students scan a code, download the test with its sounds and pictures, and practise without internet.",
+  app="To study anywhere, offline", app_p="With the Android app you scan a code, download the questions with their sounds and pictures, and practise on the bus without internet: flashcards, on your own, or with a partner.",
   app_b="Download the app (APK)", app_l="More about the app",
   help_="Would you like a hand?", help_p="QuizBuilder is free. If you'd rather not set it up yourself, write to me.",
-  helps=[("Set it up", "I install it on your school's computer or server, with backups, and show you how it works.", "Setup"),
-         ("Bring your tests", "Send me tests in Word, PDF, Google Forms or spreadsheets, and I load them with their answers checked.", "Migration"),
-         ("Something it lacks", "Another kind of question, your school's logo, a connection to another system.", "Custom%20work")],
+  helps=[("Set it up", "I install it on your computer or server, at home, at school or at your company, with backups, and show you how it works.", "Setup"),
+         ("Bring your questions", "Send me tests or questionnaires in Word, PDF, Google Forms or spreadsheets, and I load them with their answers checked.", "Migration"),
+         ("Something it lacks", "Another kind of question, your logo, a connection to another system.", "Custom%20work")],
   write="Write to me",
-  sup="Keep it free", sup_p="One person makes QuizBuilder in their spare time. If it saves you an evening of grading, you can help keep it going.",
+  sup="Keep it free", sup_p="One person makes QuizBuilder in their spare time. If it gave you a good evening or saved you a long one, you can help keep it going.",
   una="Scan it with your bank's app. Thank you!", close="Close",
-  foot="Free and open source, under the GNU GPL v3.", docs="Teacher guide", issues="Report a problem", lic="License", code="Source code"),
+  foot="Free and open source, under the GNU GPL v3.", docs="Guide", issues="Report a problem", lic="License", code="Source code"),
 "es": dict(
-  title="QuizBuilder: pruebas que calificas con tu teléfono, sin internet",
-  desc="Gratis para docentes. Escribe o pega una prueba, tómala en papel, en pantallas o como juego en vivo, y obtén las notas. Funciona en tu propia computadora, sin internet.",
-  nav=[("#how", "Cómo funciona"), ("#install", "Instalar"), ("pages/examples.html", "Ejemplos"), ("#app", "App"), ("#help", "Ayuda"), ("#support", "Apoyar"), ("https://mnavas.github.io/", "Desarrollador")],
+  title="QuizBuilder: preguntas para todo. Practicar, jugar, evaluar, preguntar",
+  desc="Estudia para un examen, evalúa un seminario, capacita a tu equipo, haz una encuesta o una evaluación 360, juega trivia en casa. En teléfonos, en la pantalla grande o en papel. Gratis, en tu propia computadora.",
+  nav=[("#uses", "Para qué sirve"), ("#ways", "Cómo funciona"), ("#install", "Instalar"), ("pages/examples.html", "Ejemplos"), ("#app", "App"), ("#help", "Ayuda"), ("#support", "Apoyar"), ("https://mnavas.github.io/", "Desarrollador")],
   other=("", "English", "en"),
-  h1="De una lista de preguntas<br>a las notas terminadas.<br><em>Sin internet.</em>",
-  lead="Toma tu prueba en papel y califícala con tu teléfono. O en pantallas, o como juego en vivo. Gratis, en tu propia computadora.",
-  cta="Instalar", cta2="Ver cómo funciona",
-  facts=["Gratis, para cualquier número de estudiantes", "Los nombres y notas se quedan en tu computadora", "En español e inglés"],
-  how="Una prueba en papel, de principio a fin",
+  h1="Preguntas<br>para todo.<br><em>Practicar, jugar,<br>evaluar, opinar.</em>",
+  lead="Estudia para un examen. Juega trivia con tu familia. Evalúa a un curso o a toda una empresa. Pregunta qué opina la gente. Escribe las preguntas una vez y úsalas en teléfonos, en la pantalla grande o en papel.",
+  cta="Instalar", cta2="Encuentra tu uso",
+  facts=["Gratis, para cuantas personas quieras", "Las respuestas se quedan en tu computadora", "Funciona sin internet, en tu propia red Wi-Fi", "En español e inglés"],
+  uses_h="¿Para qué lo vas a usar?",
+  uses=[
+    ("Estudiar para un examen", "Admisión a la universidad, GRE, SAT, licencia de conducir, un idioma. Arma tu propio banco de preguntas, o pide a una IA que lo escriba con <a href='{R}pages/examples.html#ai'>esta guía (en inglés)</a>. Preguntas al azar cada vez, cada respuesta explicada, y sin internet en tu teléfono.", "No incluye preguntas de exámenes: las traes o las escribes tú.", "admission-practice", "Prueba 10 preguntas"),
+    ("Noche de trivia", "La tele muestra la pregunta y cada teléfono es un botón. Puntos por acertar y por ser rápido, y un podio al final. Para la familia, un bar o una noche con amigos.", "", "trivia-night", "Descarga 3 rondas"),
+    ("Cursos y seminarios", "Averigua en un minuto si la sala te siguió. Toma la prueba final por enlace o en papel, y pregunta al final qué tal estuvo.", "", "course-feedback", "Descarga la encuesta"),
+    ("Tu empresa", "Inducciones, seguridad, conocimiento de productos, pruebas de capacidades para contratar. Y el juego de preguntas en la reunión del equipo, sin pagar una suscripción.", "", "safety-induction", "Descarga una inducción"),
+    ("Evaluaciones 360 y encuestas", "Preguntas donde nadie se equivoca. Las respuestas se suman por área, como trabajo en equipo o liderazgo, y el nombre es opcional.", "Un formulario por cada persona evaluada. No separa su propia opinión de la de los demás.", "review-360", "Descarga una 360"),
+    ("Psicología y entrevistas", "Tu propio cuestionario, contestado en su teléfono, en papel que tú fotografías, o por ti mientras conversan. Cada escala se suma, también los ítems invertidos.", "Suma; no interpreta ni compara con una norma. Usa cuestionarios que tengas derecho a usar.", "", ""),
+    ("Docentes que quieren despertar ganas", "Una carrera contra el reloj en el proyector, concursos de deletreo con sonido, preguntas distintas cada vez, práctica en casa. También para educar en el hogar. Y cuando toca papel, lo califica tu teléfono.", "", "", ""),
+    ("Fiestas y grupos", "¿Cuánto conoces a los novios? Bodas, cumpleaños, despedidas, grupos juveniles, clubes de lectura, para romper el hielo en un evento.", "", "how-well-do-you-know", "Descarga el juego"),
+    ("Clubes, ONG e investigación", "Olimpiadas y concursos, juegos en museos y bibliotecas, encuestas de equipo, cuestionarios de campo en papel donde no hay señal. Las respuestas salen en una hoja de cálculo.", "", "team-survey", "Descarga una encuesta"),
+  ],
+  inside="Los siete ejemplos también están dentro de QuizBuilder, en <b>Pruebas → Ejemplos</b>. En inglés hay además trivia de <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> y de <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a>, <a href='{R}downloads/Kanji_for_taveling.json'>kanji para viajar</a> y un <a href='{R}downloads/spelling-bee-example.zip'>concurso de deletreo con sonido</a>. Para abrir un archivo: Pruebas → Importar.",
+  how="En papel, leído por tu teléfono",
   steps=[
     ("Escríbela o pégala", "Copia una prueba que ya tienes en Word o PDF. Pon un asterisco antes de cada respuesta correcta y se convierte en preguntas."),
-    ("Imprímela", "Una hoja de respuestas por estudiante, con su nombre. Hasta cuatro versiones, con todo en otro orden."),
+    ("Imprímela", "Una hoja de respuestas por persona, con nombre o sin él. Hasta cuatro versiones, con todo en otro orden."),
     ("Fotografía las hojas", "Apunta tu teléfono al código de la pantalla; no hay que instalar ninguna app. Una foto por hoja, y aparece la nota."),
-    ("Listo", "Las notas están en el registro de tu curso, en la escala de tu escuela, para descargarlas en una hoja de cálculo."),
+    ("Listo", "Las notas por nombre en el registro de tu grupo, o los totales por área si es un cuestionario. Todo se descarga en una hoja de cálculo."),
   ],
   honest="<b>No adivina.</b> Si una marca no está clara, ves ese pedazo de la foto y decides tú. La lectura se hace en tu propia computadora, no en una página de internet.",
   cap_sheet="La hoja de respuestas, como la ve tu teléfono", cap_phone="Tu teléfono, un momento después",
-  ways="La misma prueba, de otras maneras",
+  ways="Escríbela una vez, úsala como quieras",
   cards=[
-    ("live", "En vivo, en el proyector", "Los estudiantes entran con un PIN y responden en su teléfono, contra el reloj."),
-    ("student", "En su propio dispositivo", "Con un enlace o un código corto. Si se cae la conexión, continúan donde estaban. Los ensayos te esperan para calificarlos."),
+    ("live", "Juéguenla en vivo", "Todos entran con un PIN y responden en su teléfono, contra el reloj. En una tele, un proyector o una sala de reuniones."),
+    ("buzz", "Cada teléfono es un botón", "No hay que instalar nada: abren la dirección o escanean el código."),
+    ("results", "Pregunta y mira el conjunto", "Totales por área, cuántas personas eligieron cada respuesta, y todos los comentarios en un solo lugar."),
+    ("opinion", "Se contesta con un enlace", "Pruebas y encuestas, con un código corto. Si se cae la conexión, continúan donde estaban."),
   ],
   more="Además",
   list_=["Casillas, verdadero o falso, respuestas cortas con varias formas de escribirlas, ensayos y lecturas", "Imágenes, grabaciones, video y fórmulas",
-    "Límite de tiempo, horario de apertura, un código por estudiante", "Preguntas al azar para cada estudiante", "Qué preguntas falló casi toda la clase",
+    "Pega preguntas desde Word o un PDF, o trae una hoja de cálculo", "Límite de tiempo, horario de apertura, un código por persona", "Preguntas al azar para cada persona", "Qué preguntas fallaron casi todos", "Grupos con registro de notas, por nombre",
     "Si corriges una respuesta, se corrigen también las notas ya puestas", "Un respaldo de todo en un solo archivo"],
   not_="Lo que conviene saber antes",
-  nots=["Una computadora tiene que hacerlo funcionar: la de la escuela o la tuya. Los teléfonos y las otras computadoras lo usan por la misma red Wi-Fi.",
+  nots=["Una computadora tiene que hacerlo funcionar: la tuya, la de tu escuela o la de tu empresa. Los teléfonos y las otras computadoras lo usan por la misma red Wi-Fi. Para personas en otros lugares hace falta un servidor.",
+    "En vivo se juegan preguntas de opción múltiple y verdadero o falso. Las encuestas se contestan por enlace o en papel.",
     "Las hojas de respuestas admiten hasta 100 preguntas con hasta 5 opciones. Las respuestas escritas las calificas tú.",
     "Calificar con fotos es nuevo. Se probó con páginas impresas y unas 2.000 respuestas simuladas. La primera vez revisa algunas hojas a mano y <a href='" + MAIL + "QuizBuilder'>cuéntame cómo te fue</a>."],
   install="Instálalo", install_sub="Cerca de media hora la primera vez, casi todo en descargas.",
@@ -96,16 +128,16 @@ T = {
   lin=["En una terminal (te ofrece instalar Docker):"],
   copy="Copiar", copied="Copiado",
   after="Windows 10 u 11, Mac o Linux; con 8 GB de memoria va bien. Después, en la misma carpeta: <code>quizbuilder start</code>, <code>stop</code>, <code>backup</code> y <code>update</code> (con <code>./</code> delante en Mac y Linux). El instalador hace sus preguntas en inglés: tu correo y una contraseña. <a href='{R}pages/install.html'>Paso a paso (en inglés)</a>.",
-  app="Para practicar en casa, sin internet", app_p="Con la app de Android, los estudiantes escanean un código, descargan la prueba con sus sonidos e imágenes y practican sin internet. La app está en inglés.",
+  app="Para estudiar en cualquier parte, sin internet", app_p="Con la app de Android escaneas un código, descargas las preguntas con sus sonidos e imágenes y practicas en el bus sin internet: con tarjetas, a solas o con alguien. La app está en inglés.",
   app_b="Descargar la app (APK)", app_l="Más sobre la app (en inglés)",
   help_="¿Quieres una mano?", help_p="QuizBuilder es gratis. Si prefieres no instalarlo por tu cuenta, escríbeme.",
-  helps=[("Instalarlo", "Lo instalo en la computadora o el servidor de tu escuela, con respaldos, y te enseño a usarlo.", "Instalar"),
-         ("Traer tus pruebas", "Envíame pruebas en Word, PDF, Google Forms u hojas de cálculo y las cargo con sus respuestas revisadas.", "Mis%20pruebas"),
-         ("Algo que le falta", "Otro tipo de pregunta, el logo de tu escuela, una conexión con otro sistema.", "A%20medida")],
+  helps=[("Instalarlo", "Lo instalo en tu computadora o servidor, en casa, en la escuela o en tu empresa, con respaldos, y te enseño a usarlo.", "Instalar"),
+         ("Traer tus preguntas", "Envíame pruebas o cuestionarios en Word, PDF, Google Forms u hojas de cálculo y las cargo con sus respuestas revisadas.", "Mis%20pruebas"),
+         ("Algo que le falta", "Otro tipo de pregunta, tu logo, una conexión con otro sistema.", "A%20medida")],
   write="Escríbeme",
-  sup="Para que siga siendo gratis", sup_p="Una sola persona hace QuizBuilder en su tiempo libre. Si te ahorra una noche de calificar, puedes ayudar a que continúe.",
+  sup="Para que siga siendo gratis", sup_p="Una sola persona hace QuizBuilder en su tiempo libre. Si te dio una buena noche o te ahorró una larga, puedes ayudar a que continúe.",
   una="Escanea el QR con la app de tu banco. ¡Muchas gracias!", close="Cerrar",
-  foot="Gratis y de código abierto, bajo la GNU GPL v3.", docs="Guía del docente (en inglés)", issues="Reportar un problema", lic="Licencia", code="Código fuente"),
+  foot="Gratis y de código abierto, bajo la GNU GPL v3.", docs="Guía (en inglés)", issues="Reportar un problema", lic="Licencia", code="Código fuente"),
 }
 
 CSS = """
@@ -129,6 +161,8 @@ nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--ink2);text-decoration
 .row{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{background:var(--honey);color:var(--ink)}.hero .btn.o{background:none;color:#fff;border-color:rgb(255 255 255/.3)}
 .facts{list-style:none;padding:0;margin-top:28px;color:#b9b0a5;font-size:.95rem}.facts li::before{content:'✓ ';color:#ffb638}
 .pair{position:relative;min-height:430px}.pair .s{border-radius:14px;width:88%;box-shadow:0 20px 50px rgb(0 0 0/.5)}.pair .p{position:absolute;right:0;top:70px;width:46%;border-radius:22px;border:6px solid #000;box-shadow:0 20px 50px rgb(0 0 0/.6)}
+.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.uses article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--honey);border-radius:16px;padding:22px;display:flex;flex-direction:column}.uses article:nth-child(3n+2){border-top-color:var(--teal)}.uses article:nth-child(3n){border-top-color:#7c5cff}.uses p{color:var(--ink2)}.uses .but{font-size:.92rem;margin-top:.7em;padding-left:12px;border-left:3px solid var(--line)}.get{margin-top:auto;padding-top:14px;font-weight:700;text-decoration:none}.get:hover{text-decoration:underline}
+.trio{display:grid;grid-template-columns:1.45fr .55fr 1.35fr;gap:20px;margin-top:36px;align-items:start}.trio img{border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgb(60 40 10/.1)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;border-top:3px solid var(--honey);padding-top:14px}.steps li::before{content:counter(s);font:700 1rem 'Bricolage Grotesque';color:var(--deep)}.steps p{color:var(--ink2)}
 .shot{border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgb(60 40 10/.1);margin-top:40px;width:100%}
 .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:18px 22px;margin-top:28px;max-width:60em}
@@ -141,8 +175,8 @@ code{font-family:'JetBrains Mono',monospace;font-size:.9em}.small{color:var(--in
 .dark{background:#17130f;color:#fff}.dark p{color:#d9d2c8;max-width:40em;margin-bottom:1.4em}.dark .btn{background:var(--honey);color:var(--ink)}.dark .btn.o{background:none;color:#fff;border-color:rgb(255 255 255/.3)}
 footer{padding:36px 0;color:var(--ink2);font-size:.95rem}footer .w{display:flex;gap:18px;flex-wrap:wrap}footer span{margin-right:auto}
 dialog{border:0;border-radius:18px;padding:26px;max-width:340px;text-align:center;margin:auto}dialog::backdrop{background:rgb(0 0 0/.6)}dialog img{margin:16px auto}
-@media(max-width:860px){.hero .w,.two,.cols,.three{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.pair{min-height:0;max-width:420px;padding-bottom:36%}header{position:static}header .w{padding-block:10px;gap:10px}nav{order:3;width:100%;gap:2px 16px}.two img{height:auto;max-height:420px}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
+@media(max-width:860px){.hero .w,.two,.cols,.three{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1.6fr .6fr}.trio img:last-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.pair{min-height:0;max-width:420px;padding-bottom:48%}header{position:static}header .w{padding-block:10px;gap:10px}nav{order:3;width:100%;gap:2px 16px}.two img{height:auto;max-height:420px}}
+@media(max-width:560px){.uses,.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
 
@@ -158,7 +192,7 @@ def page(l):
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{t['title']}</title><meta name="description" content="{t['desc']}">
-<meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['desc']}"><meta property="og:image" content="{base}assets/paper-{l}.jpg">
+<meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['desc']}"><meta property="og:image" content="{base}assets/live-{l}.jpg">
 <link rel="alternate" hreflang="en" href="{base}"><link rel="alternate" hreflang="es" href="{base}es/">
 <link rel="icon" type="image/png" href="{R}icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,17 +205,23 @@ def page(l):
 <nav>{''.join(f'<a href="{link(h)}">{x}</a>' for h, x in t['nav'])}</nav><a class="lang" lang="{t['other'][2]}" href="{R}{t['other'][0] or './'}" style="text-decoration:none">{t['other'][1]}</a></div></header>
 
 <section class="hero"><div class="w"><div><h1>{t['h1']}</h1><p>{t['lead']}</p>
-<div class="row"><a class="btn" href="#install">{t['cta']}</a><a class="btn o" href="#how">{t['cta2']}</a></div>
+<div class="row"><a class="btn" href="#install">{t['cta']}</a><a class="btn o" href="#uses">{t['cta2']}</a></div>
 <ul class="facts">{''.join(f'<li>{x}</li>' for x in t['facts'])}</ul></div>
-<div class="pair">{img('sheet', t['cap_sheet'], 's', False)}{img('phone', t['cap_phone'], 'p', False)}</div></div></section>
+<div class="pair">{img('live', t['cards'][0][1], 's', False)}{img('buzz', t['cards'][1][1], 'p', False)}</div></div></section>
 
-<section id="how"><i id="features"></i><div class="w"><h2>{t['how']}</h2>
-<ol class="steps">{''.join(f'<li><h3>{a}</h3><p>{b}</p></li>' for a, b in t['steps'])}</ol>
-<p class="note">{t['honest']}</p>{img('paper', t['how'], 'shot')}</div></section>
+<section id="uses"><i id="features"></i><div class="w"><h2>{t['uses_h']}</h2>
+<div class="uses">{''.join(f'<article><h3>{a}</h3><p>{b.replace("{R}", R)}</p>' + (f'<p class="but">{n}</p>' if n else '') + (f'<a class="get" href="{R}downloads/{f}-{l}.json" download>{g} ↓</a>' if f else '') + '</article>' for a, b, n, f, g in t['uses'])}</div>
+<p class="small">{t['inside'].replace('{R}', R)}</p></div></section>
 
-<section class="white"><div class="w"><h2>{t['ways']}</h2>
+<section class="white" id="ways"><div class="w"><h2>{t['ways']}</h2>
 <div class="two">{''.join(f'<figure>{img(n, a)}<figcaption><h3>{a}</h3><p>{b}</p></figcaption></figure>' for n, a, b in t['cards'])}</div>
-<div class="cols"><div><h3>{t['more']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['list_'])}</ul></div><div><h3>{t['not_']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['nots'])}</ul></div></div></div></section>
+</div></section>
+
+<section id="how"><div class="w"><h2>{t['how']}</h2>
+<ol class="steps">{''.join(f'<li><h3>{a}</h3><p>{b}</p></li>' for a, b in t['steps'])}</ol>
+<p class="note">{t['honest']}</p><div class="trio">{img('sheet', t['cap_sheet'])}{img('phone', t['cap_phone'])}{img('paper', t['how'])}</div></div></section>
+
+<section class="white"><div class="w"><div class="cols" style="margin-top:0"><div><h3>{t['more']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['list_'])}</ul></div><div><h3>{t['not_']}</h3><ul>{''.join(f'<li>{x}</li>' for x in t['nots'])}</ul></div></div></div></section>
 
 <section id="install"><i id="deploy"></i><div class="w"><h2>{t['install']}</h2><p>{t['install_sub']}</p>
 <div class="three" style="--paper:#fff"><div class="card"><h3>Windows</h3>{steps(t['win'])}</div>
