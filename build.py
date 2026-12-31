@@ -30,7 +30,7 @@ T = {
     ("Your company", "Inductions, safety, product knowledge, skills tests for hiring. And the live quiz at the team meeting, without paying a subscription for it.", "", "safety-induction", "Get a safety induction"),
     ("360 reviews and surveys", "Questions where nobody is wrong. Answers are added up by area, like teamwork or leadership, and names are optional.", "One form for each person reviewed. It doesn't separate their own view from the others'.", "review-360", "Get a 360 review"),
     ("Psychologists and interviewers", "Your own questionnaire, answered on their phone, on paper that you photograph, or by you as you talk. Each scale is added up, reversed items too.", "It adds up; it doesn't interpret or compare with a norm. Use questionnaires you have the right to use.", "", ""),
-    ("Teachers who want them to want to", "A race against the clock on the projector, spelling bees with sound, different questions each time, practice at home. Homeschooling too. And when it has to be paper, your phone grades it.", "", "", ""),
+    ("Instructors who want them to want to", "A race against the clock on the projector, spelling bees with sound, different questions each time, practice at home. Homeschooling too. And when it has to be paper, your phone grades it.", "", "", ""),
     ("Parties and groups", "How well do you know the couple? Weddings, birthdays, farewells, youth groups, book clubs, icebreakers at an event.", "", "how-well-do-you-know", "Get the party game"),
     ("Clubs, NGOs and research", "Olympiads and contests, museum and library quizzes, team surveys, field questionnaires on paper where there's no signal. The answers come out as a spreadsheet.", "", "team-survey", "Get a team survey"),
   ],
@@ -96,7 +96,7 @@ T = {
     ("Tu empresa", "Inducciones, seguridad, conocimiento de productos, pruebas de capacidades para contratar. Y el juego de preguntas en la reunión del equipo, sin pagar una suscripción.", "", "safety-induction", "Descarga una inducción"),
     ("Evaluaciones 360 y encuestas", "Preguntas donde nadie se equivoca. Las respuestas se suman por área, como trabajo en equipo o liderazgo, y el nombre es opcional.", "Un formulario por cada persona evaluada. No separa su propia opinión de la de los demás.", "review-360", "Descarga una 360"),
     ("Psicología y entrevistas", "Tu propio cuestionario, contestado en su teléfono, en papel que tú fotografías, o por ti mientras conversan. Cada escala se suma, también los ítems invertidos.", "Suma; no interpreta ni compara con una norma. Usa cuestionarios que tengas derecho a usar.", "", ""),
-    ("Docentes que quieren despertar ganas", "Una carrera contra el reloj en el proyector, concursos de deletreo con sonido, preguntas distintas cada vez, práctica en casa. También para educar en el hogar. Y cuando toca papel, lo califica tu teléfono.", "", "", ""),
+    ("Instructores que quieren despertar ganas", "Una carrera contra el reloj en el proyector, concursos de deletreo con sonido, preguntas distintas cada vez, práctica en casa. También para educar en el hogar. Y cuando toca papel, lo califica tu teléfono.", "", "", ""),
     ("Fiestas y grupos", "¿Cuánto conoces a los novios? Bodas, cumpleaños, despedidas, grupos juveniles, clubes de lectura, para romper el hielo en un evento.", "", "how-well-do-you-know", "Descarga el juego"),
     ("Clubes, ONG e investigación", "Olimpiadas y concursos, juegos en museos y bibliotecas, encuestas de equipo, cuestionarios de campo en papel donde no hay señal. Las respuestas salen en una hoja de cálculo.", "", "team-survey", "Descarga una encuesta"),
   ],
@@ -322,7 +322,7 @@ def page(l):
 <section class="white" id="support"><div class="w"><h2>{t['sup']}</h2><p style="max-width:40em;margin-bottom:1.4em">{t['sup_p']}</p>
 <div class="row"><a class="btn" href="https://github.com/sponsors/mnavas">GitHub Sponsors</a><a class="btn o" href="https://paypal.me/warionv">PayPal</a><button class="btn o" onclick="una.showModal()">De Una · Banco Pichincha</button></div></div></section>
 
-<footer><div class="w"><span>{t['foot']}</span><a href="{REPO}">{t['code']}</a><a href="{REPO}/blob/main/docs/teacher-guide.md">{t['docs']}</a><a href="{REPO}/issues">{t['issues']}</a><a href="{R}LICENSE">{t['lic']}</a></div></footer>
+<footer><div class="w"><span>{t['foot']}</span><a href="{REPO}">{t['code']}</a><a href="{REPO}/blob/main/docs/instructor-guide.md">{t['docs']}</a><a href="{REPO}/issues">{t['issues']}</a><a href="{R}LICENSE">{t['lic']}</a></div></footer>
 <dialog id="una" onclick="if(event.target===this)this.close()"><h3>De Una · Banco Pichincha</h3><p>{t['una']}</p><img src="{R}assets/deuna-qr.png" alt="QR De Una" width="240"><button class="btn o" onclick="una.close()">{t['close']}</button></dialog>
 <script>document.querySelectorAll('.cmd button').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>{{const x=b.textContent;b.textContent=b.dataset.ok;setTimeout(()=>b.textContent=x,1600)}}))</script>
 </body>
