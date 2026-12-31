@@ -1,4 +1,4 @@
-"""Ready-made quizzes that live only on the website (the other seven come from quizbuilder/examples/ready_made.py).
+"""Ready-made quizzes that live only on the website (the others come from quizbuilder/examples/ready_made.py).
 Edit here and run python3 build.py: it writes downloads/<name>-<language>.json."""
 import json
 from pathlib import Path

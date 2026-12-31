@@ -175,6 +175,8 @@ const READY = [
   ["course-feedback", L("How was the course?", "¿Qué tal el curso?"), L("Feedback in two minutes", "Opiniones en dos minutos"), "ask"],
   ["team-survey", L("Team survey", "Encuesta al equipo"), L("How work is going", "Cómo va el trabajo"), "ask"],
   ["check-in", L("How has your week been?", "¿Cómo estuvo tu semana?"), L("To open a conversation; not a diagnosis", "Para abrir una conversación; no es un diagnóstico"), "ask"],
+  ["observation-form", L("Observation form", "Ficha de observación"), L("Family, tutor and psychologist, about the same child", "Familia, tutoría y psicología, sobre la misma persona"), "ask"],
+  ["skills-practice", L("Skills practice", "Práctica de habilidades"), L("Words, numbers, order and detail", "Palabras, números, orden y detalle"), "practise"],
 ];
 const MORE = ES ? [] : [["Naruto_Tribia", "Naruto trivia", "213 questions", "play"], ["super-mario-trivia", "Super Mario trivia", "13 questions", "play"], ["Kanji_for_taveling", "Kanji for travelling", "52 signs you will see in Japan", "practise"], ["driving-exam-example", "Driving theory", "40 example questions, not an official exam", "practise"]];
 

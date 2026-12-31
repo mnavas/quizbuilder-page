@@ -33,7 +33,7 @@ T = {
     ("Parties and groups", "How well do you know the couple? Weddings, birthdays, farewells, youth groups, book clubs, icebreakers at an event.", "", "how-well-do-you-know", "Get the party game"),
     ("Clubs, NGOs and research", "Olympiads and contests, museum and library quizzes, team surveys, field questionnaires on paper where there's no signal. The answers come out as a spreadsheet.", "", "team-survey", "Get a team survey"),
   ],
-  inside="The six examples are also inside QuizBuilder, under <b>Tests → Examples</b>. There is <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> and <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a> trivia too, <a href='{R}downloads/Kanji_for_taveling.json'>kanji for travelling</a> and a <a href='{R}downloads/spelling-bee-example.zip'>spelling bee with sound</a>. To open a file: Tests → Import.",
+  inside="The eight examples are also inside QuizBuilder, under <b>Tests → Examples</b>. There is <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> and <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a> trivia too, <a href='{R}downloads/Kanji_for_taveling.json'>kanji for travelling</a> and a <a href='{R}downloads/spelling-bee-example.zip'>spelling bee with sound</a>. To open a file: Tests → Import.",
   how="On paper, read by your phone",
   steps=[
     ("Write it, or paste it", "Copy a test you already have in Word or a PDF. Put an asterisk before each right answer and it becomes questions."),
@@ -98,7 +98,7 @@ T = {
     ("Fiestas y grupos", "¿Cuánto conoces a los novios? Bodas, cumpleaños, despedidas, grupos juveniles, clubes de lectura, para romper el hielo en un evento.", "", "how-well-do-you-know", "Descarga el juego"),
     ("Clubes, ONG e investigación", "Olimpiadas y concursos, juegos en museos y bibliotecas, encuestas de equipo, cuestionarios de campo en papel donde no hay señal. Las respuestas salen en una hoja de cálculo.", "", "team-survey", "Descarga una encuesta"),
   ],
-  inside="Los seis ejemplos también están dentro de QuizBuilder, en <b>Pruebas → Ejemplos</b>. En inglés hay además trivia de <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> y de <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a>, <a href='{R}downloads/Kanji_for_taveling.json'>kanji para viajar</a> y un <a href='{R}downloads/spelling-bee-example.zip'>concurso de deletreo con sonido</a>. Para abrir un archivo: Pruebas → Importar.",
+  inside="Los ocho ejemplos también están dentro de QuizBuilder, en <b>Pruebas → Ejemplos</b>. En inglés hay además trivia de <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> y de <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a>, <a href='{R}downloads/Kanji_for_taveling.json'>kanji para viajar</a> y un <a href='{R}downloads/spelling-bee-example.zip'>concurso de deletreo con sonido</a>. Para abrir un archivo: Pruebas → Importar.",
   how="En papel, leído por tu teléfono",
   steps=[
     ("Escríbela o pégala", "Copia una prueba que ya tienes en Word o PDF. Pon un asterisco antes de cada respuesta correcta y se convierte en preguntas."),
