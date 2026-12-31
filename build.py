@@ -314,7 +314,7 @@ def page(l):
 <div class="card"><h3>Linux</h3>{steps(t['lin'], cmd('git clone https://github.com/mnavas/quizbuilder.git' + chr(10) + 'cd quizbuilder' + chr(10) + './quizbuilder install'))}</div></div>
 <p class="small">{t['after'].replace('{R}', R)}</p></div></section>
 
-<section class="dark" id="app"><div class="w"><h2>{t['app']}</h2><p>{t['app_p']}</p><div class="row"><a class="btn" href="{REPO}/releases/download/v1.0.0/QuizBuilder.apk">{t['app_b']}</a><a class="btn o" href="{R}pages/app.html">{t['app_l']}</a></div></div></section>
+<section class="dark" id="app"><div class="w"><h2>{t['app']}</h2><p>{t['app_p']}</p><div class="row"><a class="btn" href="{REPO}/releases/latest/download/quizbuilder.apk">{t['app_b']}</a><a class="btn o" href="{R}pages/app.html">{t['app_l']}</a></div></div></section>
 
 <section id="help"><i id="services"></i><div class="w"><h2>{t['help_']}</h2><p>{t['help_p']}</p>
 <div class="three" style="--paper:#fff">{''.join(f'<div class="card"><h3>{a}</h3><p>{b}</p><a href="{MAIL}QuizBuilder%20{s}">{t["write"]} →</a></div>' for a, b, s in t['helps'])}</div></div></section>
