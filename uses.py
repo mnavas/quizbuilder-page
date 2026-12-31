@@ -1,7 +1,7 @@
 """One page per kind of person: for/<slug>.html in English and es/para/<slug>.html in Spanish. Texts only; build.py makes the pages.
 now = what works in the browser without installing. full = with QuizBuilder installed. know = limits, said plainly."""
 
-ORDER = ["exam", "trivia", "course", "company", "r360", "questionnaire", "teacher", "party", "survey", "kahoot"]
+ORDER = ["exam", "trivia", "course", "company", "questionnaire", "teacher", "party", "survey", "kahoot"]
 
 U = {
 "exam": dict(q="admission-practice", way="practise", img="student",
@@ -48,17 +48,6 @@ U = {
   try_="Abrir la inducción", now=["Abre el ejemplo, o pega las preguntas de tu propio manual.", "Entrega una tablet: cada persona nueva escribe su nombre y contesta.", "Mira cuánto acertó cada quien, y qué pregunta fallan todos.", "Juéguenla en la reunión del equipo, por departamentos."],
   full=["Un enlace o código por persona, con límite de tiempo y nota mínima.", "Grupos por departamento o turno, con los resultados de todos por nombre.", "Preguntas al azar, para que dos personas juntas no tengan la misma prueba.", "¿No hay teléfonos en el taller? Imprímela y lee las hojas con una foto."],
   know=["Una prueba muestra lo que alguien sabe hoy. Que no sea la única razón para contratar o despedir a nadie.", "No se conecta con sistemas de recursos humanos; los resultados salen en una hoja de cálculo."])),
-"r360": dict(q="review-360", way="ask", img="opinion",
- en=dict(slug="360-feedback", name="360 reviews", title="Free 360 feedback form, with totals by area", desc="A ready 360 review: communication, teamwork, results and leadership, plus two open questions. No names, no price per person.",
-  h1="A 360 review without a price per person", lead="Colleagues, the manager and the team answer the same short form. You see the average by area, how many chose each answer, and every comment.",
-  try_="Open the 360 form", now=["Open the example and see the form as they will.", "Press “Change names and questions” and write the name of the person reviewed and your own questions.", "Whoever reviews answers without a name on a shared tablet.", "Look at the areas with the person, and agree on one change."],
-  full=["Send the form by link: each person answers on their own phone, with or without a name.", "One copy of the form for each person reviewed.", "Totals by area and the comments in one place, on your own computer."],
-  know=["It doesn't separate the person's own view from the others'. Make two copies of the form if you need to compare them.", "In a group of two or three, people recognise each other by what they write. Say so before you start.", "It's for helping someone grow; alone it's a poor reason for a raise or a dismissal."]),
- es=dict(slug="evaluacion-360", name="Evaluaciones 360", title="Formulario de evaluación 360 gratis, con totales por área", desc="Una evaluación 360 lista: comunicación, trabajo en equipo, resultados y liderazgo, más dos preguntas abiertas. Sin nombres y sin precio por persona.",
-  h1="Una evaluación 360 sin precio por persona", lead="Colegas, jefatura y equipo contestan el mismo formulario corto. Tú ves el promedio por área, cuántas personas eligieron cada respuesta y todos los comentarios.",
-  try_="Abrir la evaluación 360", now=["Abre el ejemplo y mira el formulario como lo verán.", "Presiona «Cambiar nombres y preguntas» y ponlo a nombre de quien evalúas, con tus propias preguntas.", "Quien evalúa contesta sin nombre en una tablet compartida.", "Mira las áreas con la persona y acuerden un cambio."],
-  full=["Envía el formulario por enlace: cada quien contesta en su teléfono, con nombre o sin él.", "Una copia del formulario por cada persona evaluada.", "Totales por área y comentarios en un solo lugar, en tu propia computadora."],
-  know=["No separa la opinión de la propia persona de la de los demás. Haz dos copias del formulario si necesitas compararlas.", "En un grupo de dos o tres, la gente se reconoce por lo que escribe. Dilo antes de empezar.", "Sirve para ayudar a crecer; por sí sola es mala razón para un aumento o un despido."])),
 "questionnaire": dict(q="check-in", way="ask", img="results",
  en=dict(slug="questionnaires", name="Psychologists and interviewers", title="Give your own questionnaire and get each scale added up", desc="For psychologists, counsellors and interviewers: your questionnaire on a tablet, on paper or filled in as you talk. Each scale is added up, reversed items too.",
   h1="Your questionnaire, added up before the talk begins", lead="For psychologists, counsellors, social workers and interviewers. The person answers on your tablet, or you fill it in as you talk, and each scale is already added up.",

@@ -14,7 +14,7 @@ DOCKER = "https://www.docker.com/products/docker-desktop/"
 T = {
 "en": dict(
   title="QuizBuilder: questions for anything. Practise, play, test, ask",
-  desc="Study for an exam, test a seminar, train your team, run a survey or a 360 review, play trivia at home. On phones, on the big screen or on paper. Free, on your own computer.",
+  desc="Study for an exam, test a seminar, train your team, run a survey, play trivia at home. On phones, on the big screen or on paper. Free, on your own computer.",
   nav=[("play/", "Try it now"), ("#uses", "What it's for"), ("#install", "Install"), ("pages/examples.html", "Examples"), ("#app", "App"), ("#help", "Help"), ("#support", "Support"), ("https://mnavas.github.io/", "Developer")],
   other=("es/", "Español", "es"),
   h1="Questions<br>for anything.<br><em>Practise, play,<br>test, ask.</em>",
@@ -28,13 +28,12 @@ T = {
     ("Trivia night", "The TV shows the question and every phone is a buzzer. Points for being right and for being fast, a podium at the end. For the family, a bar, or a night with friends.", "", "trivia-night", "Get 3 rounds"),
     ("Courses and seminars", "Find out in a minute whether the room followed you. Give the final test by link or on paper, and ask at the end how it went.", "", "course-feedback", "Get the feedback form"),
     ("Your company", "Inductions, safety, product knowledge, skills tests for hiring. And the live quiz at the team meeting, without paying a subscription for it.", "", "safety-induction", "Get a safety induction"),
-    ("360 reviews and surveys", "Questions where nobody is wrong. Answers are added up by area, like teamwork or leadership, and names are optional.", "One form for each person reviewed. It doesn't separate their own view from the others'.", "review-360", "Get a 360 review"),
     ("Psychologists and interviewers", "Your own questionnaire, answered on their phone, on paper that you photograph, or by you as you talk. Each scale is added up, reversed items too.", "It adds up; it doesn't interpret or compare with a norm. Use questionnaires you have the right to use.", "", ""),
     ("Instructors who want them to want to", "A race against the clock on the projector, spelling bees with sound, different questions each time, practice at home. Homeschooling too. And when it has to be paper, your phone grades it.", "", "", ""),
     ("Parties and groups", "How well do you know the couple? Weddings, birthdays, farewells, youth groups, book clubs, icebreakers at an event.", "", "how-well-do-you-know", "Get the party game"),
     ("Clubs, NGOs and research", "Olympiads and contests, museum and library quizzes, team surveys, field questionnaires on paper where there's no signal. The answers come out as a spreadsheet.", "", "team-survey", "Get a team survey"),
   ],
-  inside="The seven examples are also inside QuizBuilder, under <b>Tests → Examples</b>. There is <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> and <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a> trivia too, <a href='{R}downloads/Kanji_for_taveling.json'>kanji for travelling</a> and a <a href='{R}downloads/spelling-bee-example.zip'>spelling bee with sound</a>. To open a file: Tests → Import.",
+  inside="The six examples are also inside QuizBuilder, under <b>Tests → Examples</b>. There is <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> and <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a> trivia too, <a href='{R}downloads/Kanji_for_taveling.json'>kanji for travelling</a> and a <a href='{R}downloads/spelling-bee-example.zip'>spelling bee with sound</a>. To open a file: Tests → Import.",
   how="On paper, read by your phone",
   steps=[
     ("Write it, or paste it", "Copy a test you already have in Word or a PDF. Put an asterisk before each right answer and it becomes questions."),
@@ -80,7 +79,7 @@ T = {
   foot="Free and open source, under the GNU GPL v3.", docs="Guide", issues="Report a problem", lic="License", code="Source code"),
 "es": dict(
   title="QuizBuilder: preguntas para todo. Practicar, jugar, evaluar, preguntar",
-  desc="Estudia para un examen, evalúa un seminario, capacita a tu equipo, haz una encuesta o una evaluación 360, juega trivia en casa. En teléfonos, en la pantalla grande o en papel. Gratis, en tu propia computadora.",
+  desc="Estudia para un examen, evalúa un seminario, capacita a tu equipo, haz una encuesta, juega trivia en casa. En teléfonos, en la pantalla grande o en papel. Gratis, en tu propia computadora.",
   nav=[("es/play/", "Pruébalo ya"), ("#uses", "Para qué sirve"), ("#install", "Instalar"), ("pages/examples.html", "Ejemplos"), ("#app", "App"), ("#help", "Ayuda"), ("#support", "Apoyar"), ("https://mnavas.github.io/", "Desarrollador")],
   other=("", "English", "en"),
   h1="Preguntas<br>para todo.<br><em>Practicar, jugar,<br>evaluar, opinar.</em>",
@@ -94,13 +93,12 @@ T = {
     ("Noche de trivia", "La tele muestra la pregunta y cada teléfono es un botón. Puntos por acertar y por ser rápido, y un podio al final. Para la familia, un bar o una noche con amigos.", "", "trivia-night", "Descarga 3 rondas"),
     ("Cursos y seminarios", "Averigua en un minuto si la sala te siguió. Toma la prueba final por enlace o en papel, y pregunta al final qué tal estuvo.", "", "course-feedback", "Descarga la encuesta"),
     ("Tu empresa", "Inducciones, seguridad, conocimiento de productos, pruebas de capacidades para contratar. Y el juego de preguntas en la reunión del equipo, sin pagar una suscripción.", "", "safety-induction", "Descarga una inducción"),
-    ("Evaluaciones 360 y encuestas", "Preguntas donde nadie se equivoca. Las respuestas se suman por área, como trabajo en equipo o liderazgo, y el nombre es opcional.", "Un formulario por cada persona evaluada. No separa su propia opinión de la de los demás.", "review-360", "Descarga una 360"),
     ("Psicología y entrevistas", "Tu propio cuestionario, contestado en su teléfono, en papel que tú fotografías, o por ti mientras conversan. Cada escala se suma, también los ítems invertidos.", "Suma; no interpreta ni compara con una norma. Usa cuestionarios que tengas derecho a usar.", "", ""),
     ("Instructores que quieren despertar ganas", "Una carrera contra el reloj en el proyector, concursos de deletreo con sonido, preguntas distintas cada vez, práctica en casa. También para educar en el hogar. Y cuando toca papel, lo califica tu teléfono.", "", "", ""),
     ("Fiestas y grupos", "¿Cuánto conoces a los novios? Bodas, cumpleaños, despedidas, grupos juveniles, clubes de lectura, para romper el hielo en un evento.", "", "how-well-do-you-know", "Descarga el juego"),
     ("Clubes, ONG e investigación", "Olimpiadas y concursos, juegos en museos y bibliotecas, encuestas de equipo, cuestionarios de campo en papel donde no hay señal. Las respuestas salen en una hoja de cálculo.", "", "team-survey", "Descarga una encuesta"),
   ],
-  inside="Los siete ejemplos también están dentro de QuizBuilder, en <b>Pruebas → Ejemplos</b>. En inglés hay además trivia de <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> y de <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a>, <a href='{R}downloads/Kanji_for_taveling.json'>kanji para viajar</a> y un <a href='{R}downloads/spelling-bee-example.zip'>concurso de deletreo con sonido</a>. Para abrir un archivo: Pruebas → Importar.",
+  inside="Los seis ejemplos también están dentro de QuizBuilder, en <b>Pruebas → Ejemplos</b>. En inglés hay además trivia de <a href='{R}downloads/Naruto_Tribia.json'>Naruto</a> y de <a href='{R}downloads/super-mario-trivia.json'>Super Mario</a>, <a href='{R}downloads/Kanji_for_taveling.json'>kanji para viajar</a> y un <a href='{R}downloads/spelling-bee-example.zip'>concurso de deletreo con sonido</a>. Para abrir un archivo: Pruebas → Importar.",
   how="En papel, leído por tu teléfono",
   steps=[
     ("Escríbela o pégala", "Copia una prueba que ya tienes en Word o PDF. Pon un asterisco antes de cada respuesta correcta y se convierte en preguntas."),
@@ -167,7 +165,7 @@ nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--ink2);text-decoration
 .row{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{background:var(--honey);color:var(--ink)}.hero .btn.o{background:none;color:#fff;border-color:rgb(255 255 255/.3)}
 .facts{list-style:none;padding:0;margin-top:28px;color:#b9b0a5;font-size:.95rem}.facts li::before{content:'✓ ';color:#ffb638}
 .pair{position:relative;min-height:430px}.pair .s{border-radius:14px;width:88%;box-shadow:0 20px 50px rgb(0 0 0/.5)}.pair .p{position:absolute;right:0;top:70px;width:46%;border-radius:22px;border:6px solid #000;box-shadow:0 20px 50px rgb(0 0 0/.6)}
-.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.uses article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--honey);border-radius:16px;padding:22px;display:flex;flex-direction:column}.uses article:nth-child(3n+2){border-top-color:var(--teal)}.uses article:nth-child(3n){border-top-color:#7c5cff}.uses p{color:var(--ink2)}.uses .but{font-size:.92rem;margin-top:.7em;padding-left:12px;border-left:3px solid var(--line)}.uses h3 a{color:inherit;text-decoration:none}.uses h3 a:hover{text-decoration:underline}.uses .get{margin-top:auto;padding-top:14px;font-weight:700;display:flex;gap:20px}.get a{padding:4px 0}
+.uses{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.uses article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--honey);border-radius:16px;padding:22px;display:flex;flex-direction:column}.uses article:nth-child(3n+2){border-top-color:var(--teal)}.uses article:nth-child(3n){border-top-color:#7c5cff}.uses p{color:var(--ink2)}.uses .but{font-size:.92rem;margin-top:.7em;padding-left:12px;border-left:3px solid var(--line)}.uses h3 a{color:inherit;text-decoration:none}.uses h3 a:hover{text-decoration:underline}.uses .get{margin-top:auto;padding-top:14px;font-weight:700;display:flex;gap:20px}.get a{padding:4px 0}
 .use .s{justify-self:center;border-radius:14px;box-shadow:0 20px 50px rgb(0 0 0/.5);max-height:420px;object-fit:cover;object-position:top}.hero.use h1{font-size:clamp(2.1rem,4.6vw,3.3rem)}.cols ol{padding-left:1.3em}.sample{list-style:none;padding:0!important}.sample li{border-left:3px solid var(--honey);padding-left:14px;margin-bottom:1em}.sample span{display:block;color:var(--ink2)}.chips a{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 16px;text-decoration:none;color:var(--ink)}.chips a:hover{border-color:var(--deep)}.cols h2{font-size:clamp(1.4rem,3vw,1.9rem)}.cols .btn{margin-top:4px}
 .trio{display:grid;grid-template-columns:1.45fr .55fr 1.35fr;gap:20px;margin-top:36px;align-items:start}.trio img{border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgb(60 40 10/.1)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;border-top:3px solid var(--honey);padding-top:14px}.steps li::before{content:counter(s);font:700 1rem 'Bricolage Grotesque';color:var(--deep)}.steps p{color:var(--ink2)}
@@ -188,7 +186,7 @@ dialog{border:0;border-radius:18px;padding:26px;max-width:340px;text-align:cente
 """
 
 BASE = "https://mnavas.github.io/quizbuilder-page/"
-CARDS = ["exam", "trivia", "course", "company", "r360", "questionnaire", "teacher", "party", "survey"]   # same order as `uses` above
+CARDS = ["exam", "trivia", "course", "company", "questionnaire", "teacher", "party", "survey"]   # same order as `uses` above
 where = lambda l, k: f"es/para/{U[k]['es']['slug']}.html" if l == "es" else f"for/{U[k]['en']['slug']}.html"
 path = lambda l, k, R="": R + where(l, k)
 playing = lambda l, k: f"{'es/' if l == 'es' else ''}play/?q={U[k]['q']}&amp;as={U[k]['way']}"
@@ -329,6 +327,16 @@ def page(l):
 </html>
 """
 
+def moved(l, to):
+    """A page that no longer exists: old links go on to `to`."""
+    url, name = BASE + where(l, to), html.escape(U[to][l]["name"])
+    return f'''<!DOCTYPE html>
+<html lang="{l}"><head><meta charset="utf-8"><title>{name}</title><meta name="robots" content="noindex"><link rel="canonical" href="{url}"><meta http-equiv="refresh" content="0; url={url}"></head>
+<body><p><a href="{url}">{name}</a></p></body></html>
+'''
+
+for name, l in (("for/360-feedback.html", "en"), ("es/para/evaluacion-360.html", "es")):
+    (HERE / name).write_text(moved(l, "survey"), encoding="utf-8")
 files = {"index.html": page("en"), "es/index.html": page("es"), "play/index.html": play_page("en"), "es/play/index.html": play_page("es"),
          **{where(l, k): use_page(l, k) for k in ORDER for l in ("en", "es")}}
 for name, text in files.items():

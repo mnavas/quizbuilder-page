@@ -60,7 +60,7 @@ function fromFile(data) {
     } else if (x.type === "multiple_choice") { const v = ca?.value ?? (Array.isArray(ca) ? ca[0] : ca); q.right = v == null ? [] : [at(v)]; }
     else if (x.type === "multiple_select") q.right = (ca?.values ?? (typeof ca === "string" ? ca.split(",") : ca) ?? []).map(at);
     else if (x.type === "short_text") q.text = ca == null ? [] : typeof ca === "string" ? [ca] : [ca.text, ...(ca.also || [])].filter(Boolean).map(String);
-    else if (x.type === "scale") { q.area = String(ca?.area || ""); q.values = ids.map((id) => Number(ca?.values?.[id]) || 0); }
+    else if (x.type === "scale") { q.area = String(ca?.area || ""); q.values = ids.map((id) => number(ca?.values?.[id])); }
     else if (x.type !== "long_text") { quiz.left++; continue; }
     q.right = q.right.filter((i) => i >= 0);
     if (hasMedia(x.prompt_json) || x.media_ref || x.audio || !q.prompt.trim()) { quiz.left++; continue; }
@@ -115,7 +115,7 @@ function toFile(quiz) {
   for (const q of quiz.q) {
     if (!blocks.length || blocks[blocks.length - 1].title !== q.part) blocks.push({ title: q.part, questions: [] });
     let x;
-    if (q.type === "scale") x = { type: "scale", prompt: q.prompt, options: q.options, correct_answer: { area: q.area, values: Object.fromEntries(q.values.map((v, i) => [letter(i).toLowerCase(), v])) } };
+    if (q.type === "scale") x = { type: "scale", prompt: q.prompt, options: q.options, correct_answer: { area: q.area, values: Object.fromEntries(q.values.map((v, i) => [letter(i).toLowerCase(), v]).filter(([, v]) => v !== null)) } };
     else {
       x = toImport({ type: q.type, prompt: q.prompt, options: q.type === "true_false" ? [] : q.options, correct: q.right, answer: q.type === "true_false" ? (q.right.length ? ["true", "false"][q.right[0]] : "") : q.text?.[0] || "" });
       if (q.text?.length > 1) x.correct_answer.also = q.text.slice(1);
@@ -150,13 +150,16 @@ async function unpack(code) {
     const type = TYPE[c], list = Array.isArray(r) ? r : [];
     const options = type === "true_false" ? TF : (Array.isArray(o) ? o : []).slice(0, 12).map(str);
     return { type, prompt: str(p), options, part: str(part), right: type === "scale" || type === "short_text" ? [] : list.map(Number).filter((i) => i >= 0 && i < options.length),
-      why: type === "scale" ? "" : str(w), area: type === "scale" ? str(w) : undefined, values: type === "scale" ? options.map((_, i) => Number(list[i]) || 0) : undefined, text: type === "short_text" ? list.map(str) : undefined };
+      why: type === "scale" ? "" : str(w), area: type === "scale" ? str(w) : undefined, values: type === "scale" ? options.map((_, i) => number(list[i])) : undefined, text: type === "short_text" ? list.map(str) : undefined };
   });
   if (!q.length) throw new Error("empty");
   return { title: str(title), description: str(description), q };
 }
 
 // ── What each quiz can be used for ───────────────────────────────────────────
+/** The number of an answer; null for one that doesn't count, like "I can't tell". */
+function number(v) { return v == null || v === "" || !Number.isFinite(Number(v)) ? null : Number(v); }
+const lowestFirst = (values) => { const v = values.filter((x) => x !== null).sort((a, b) => a - b); return values.map((x) => (x === null ? null : v.shift())); };
 const gradable = (q) => q.right.length > 0 || q.text?.length > 0;
 const playable = (q) => gradable(q);
 const isSurvey = (quiz) => !quiz.q.some(gradable);
@@ -170,7 +173,6 @@ const READY = [
   ["planets", L("The solar system", "El sistema solar"), L("12 questions for a class", "12 preguntas para una clase"), "play"],
   ["safety-induction", L("Safety induction", "Inducción de seguridad"), L("For new staff", "Para personal nuevo"), "ask"],
   ["course-feedback", L("How was the course?", "¿Qué tal el curso?"), L("Feedback in two minutes", "Opiniones en dos minutos"), "ask"],
-  ["review-360", L("360 review", "Evaluación 360"), L("Four areas, no names", "Cuatro áreas, sin nombres"), "ask"],
   ["team-survey", L("Team survey", "Encuesta al equipo"), L("How work is going", "Cómo va el trabajo"), "ask"],
   ["check-in", L("How has your week been?", "¿Cómo estuvo tu semana?"), L("To open a conversation; not a diagnosis", "Para abrir una conversación; no es un diagnóstico"), "ask"],
 ];
@@ -234,6 +236,7 @@ async function keep(q) {
   menu(saved ? "" : L("This browser won't save it. Keep a copy with “Save as a file”.", "Este navegador no lo guarda. Guarda una copia con «Guardar como archivo»."));
 }
 async function openReady(id, way) {
+  if (id === "review-360") id = "team-survey";   // no longer offered; old links open the survey
   const known = [...READY, ...MORE].find((r) => r[0] === id);
   if (!known) return home();
   try {
@@ -293,7 +296,7 @@ function edit() {
   };
   const like = (type) => {
     const last = [...q.q].reverse().find((x) => x.type === type), part = q.q[q.q.length - 1]?.part || "";
-    if (type === "scale") return { type, prompt: "", options: [...last.options], values: [...last.values].sort((a, b) => a - b), area: last.area, right: [], why: "", part };
+    if (type === "scale") return { type, prompt: "", options: [...last.options], values: lowestFirst(last.values), area: last.area, right: [], why: "", part };
     return { type, prompt: "", options: type === "multiple_choice" ? ["", "", "", ""] : [], right: [], why: "", part };
   };
   const add = (type, t) => btn(t, () => { q.q.push(like(type)); draw(true); }, "o");
@@ -424,10 +427,22 @@ function form(askName) {
     show(h("div", { class: "end" }, title(L("Thank you!", "¡Gracias!")), h("p", { class: "lead" }, L("Your answers are saved. Pass the device on.", "Tus respuestas quedaron guardadas. Pasa el dispositivo.")), h("div", { class: "row mid" }, btn(L("Next person", "Siguiente persona"), () => form(askName)), btn(L("Everybody has answered", "Ya contestaron todos"), askStart, "o"))));
   })));
 }
+/** Each area: every person's total, and their average by question when all its questions have the same range. */
 function areasOf(list) {
   const m = new Map();
-  quiz.q.forEach((q, i) => { if (q.type !== "scale") return; const v = m.get(q.area) || { lo: 0, hi: 0, people: list.map(() => 0), full: list.map(() => true) }; v.lo += Math.min(...q.values); v.hi += Math.max(...q.values); list.forEach((p, k) => { if (p.a[i]?.length) v.people[k] += q.values[p.a[i][0]]; else v.full[k] = false; }); m.set(q.area, v); });
+  quiz.q.forEach((q, i) => {
+    const nums = (q.type === "scale" ? q.values : []).filter((x) => x !== null); if (!nums.length) return;
+    const lo = Math.min(...nums), hi = Math.max(...nums), v = m.get(q.area) || { lo: 0, hi: 0, one: [lo, hi], people: list.map(() => 0), n: list.map(() => 0), full: list.map(() => true) };
+    v.lo += lo; v.hi += hi; if (v.one && (v.one[0] !== lo || v.one[1] !== hi)) v.one = null;
+    list.forEach((p, k) => { const x = p.a[i]?.length ? q.values[p.a[i][0]] : null; if (x === null) v.full[k] = false; else { v.people[k] += x; v.n[k]++; } });
+    m.set(q.area, v);
+  });
   return m;
+}
+/** The average of an area among everybody: [value, lowest, highest], or null when nobody counts. */
+function areaMean(v) {
+  const each = v.people.map((x, k) => (v.one ? (v.n[k] ? x / v.n[k] : null) : v.full[k] ? x : null)).filter((x) => x !== null);
+  return each.length ? [each.reduce((s, x) => s + x, 0) / each.length, ...(v.one || [v.lo, v.hi])] : null;
 }
 function results() {
   const list = answers(), graded = quiz.q.map((q, i) => (gradable(q) ? i : -1)).filter((i) => i >= 0), areas = areasOf(list);
@@ -437,7 +452,7 @@ function results() {
   const cell = (s) => { s = String(s); if (/^[=+\-@\t]/.test(s) && !/^-?\d+(\.\d+)?$/.test(s)) s = "'" + s; return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   const csv = () => "\uFEFF" + [[L("Name", "Nombre"), L("Date", "Fecha"), ...(graded.length ? [L("Right", "Aciertos")] : []), ...[...areas.keys()].map((k) => k || L("Total", "Total")), ...quiz.q.map((q) => q.prompt)], ...list.map((p, k) => [p.name, p.at, ...(graded.length ? [score(p)] : []), ...[...areas.values()].map((v) => (v.full[k] ? v.people[k] : "")), ...quiz.q.map((q, i) => say(q, p.a[i]))])].map((r) => r.map(cell).join(",")).join("\r\n");
   show(back(askStart), title(L("Results", "Resultados")), h("p", { class: "lead" }, list.length === 1 ? L("1 person answered", "Contestó 1 persona") : `${list.length} ${L("people answered", "personas contestaron")}`),
-    areas.size > 0 && h("section", {}, h("h2", {}, L("By area", "Por área")), [...areas].map(([k, v]) => { const ok = v.people.filter((_, i) => v.full[i]); if (!ok.length) return bar(k || "Total", 0, "–"); const avg = ok.reduce((s, x) => s + x, 0) / ok.length; return bar(k || "Total", (avg - v.lo) / (v.hi - v.lo || 1), `${avg.toFixed(1)} / ${v.hi}`); }), h("p", { class: "hint" }, L("The average of whoever answered every question of the area.", "El promedio de quienes contestaron todas las preguntas del área."))),
+    areas.size > 0 && h("section", {}, h("h2", {}, L("By area", "Por área")), [...areas].map(([k, v]) => { const x = areaMean(v); return x ? bar(k || "Total", (x[0] - x[1]) / (x[2] - x[1] || 1), `${x[0].toFixed(1)} / ${x[2]}`) : bar(k || "Total", 0, "–"); }), h("p", { class: "hint" }, [...areas.values()].every((v) => v.one) ? L("The average of what each person answered.", "El promedio de lo que contestó cada persona.") : L("The average of what each person answered. Areas that mix kinds of answers show the total of whoever answered all of it.", "El promedio de lo que contestó cada persona. Las áreas que mezclan tipos de respuesta muestran el total de quienes contestaron todo."))),
     (graded.length > 0 || (areas.size > 0 && list.some((p) => p.name))) && h("section", {}, h("h2", {}, L("By person", "Por persona")), h("div", { class: "scroll" }, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, L("Name", "Nombre")), graded.length > 0 && h("th", {}, L("Right", "Aciertos")), [...areas.keys()].map((k) => h("th", {}, k || "Total")))), h("tbody", {}, list.map((p, k) => h("tr", {}, h("td", {}, p.name || `#${k + 1}`), graded.length > 0 && h("td", {}, `${score(p)} / ${graded.length}`), [...areas.values()].map((v) => h("td", {}, v.full[k] ? String(v.people[k]) : "–")))))))),
     h("section", {}, h("h2", {}, L("Question by question", "Pregunta por pregunta")), quiz.q.map((q, i) => { const g = list.map((p) => p.a[i]).filter((x) => x?.length); return h("div", { class: "one" }, h("h3", {}, q.prompt), q.options.length ? q.options.map((o, k) => { const n = g.filter((x) => x.includes(k)).length; return bar(o, g.length ? n / g.length : 0, String(n), q.right.includes(k) ? "ok" : ""); }) : g.length ? h("ul", {}, g.map((x) => h("li", {}, x))) : h("p", { class: "hint" }, L("Nobody wrote anything.", "Nadie escribió nada."))); })),
     h("div", { class: "row" }, btn(L("Download as a spreadsheet", "Descargar en hoja de cálculo"), () => save(csv(), fileName(quiz.title) + ".csv", "text/csv")), btn(L("Delete the answers", "Borrar las respuestas"), () => { if (confirm(L("Delete all these answers from this browser?", "¿Borrar todas estas respuestas de este navegador?"))) { store.del("a:" + quizId); askStart(); } }, "o")));
