@@ -15,8 +15,6 @@ T = {
 "en": dict(
   title="QuizBuilder: questions for anything. Practise, play, test, ask",
   desc="Study for an exam, test a seminar, train your team, run a survey, play trivia at home. On phones, on the big screen or on paper. Free, on your own computer.",
-  nav=[("play/", "Try it now"), ("#uses", "What it's for"), ("#install", "Install"), ("pages/examples.html", "Examples"), ("#app", "App"), ("#help", "Help"), ("#support", "Support"), ("https://mnavas.github.io/", "Developer")],
-  other=("es/", "Español", "es"),
   h1="Questions<br>for anything.<br><em>Practise, play,<br>test, ask.</em>",
   lead="Study for an exam. Play trivia with your family. Test a class or a whole company. Ask people what they think. Write the questions once and use them on phones, on the big screen or on paper.",
   cta="Try it now, in your browser", cta2="Install the full version",
@@ -80,8 +78,6 @@ T = {
 "es": dict(
   title="QuizBuilder: preguntas para todo. Practicar, jugar, evaluar, preguntar",
   desc="Estudia para un examen, evalúa un seminario, capacita a tu equipo, haz una encuesta, juega trivia en casa. En teléfonos, en la pantalla grande o en papel. Gratis, en tu propia computadora.",
-  nav=[("es/play/", "Pruébalo ya"), ("#uses", "Para qué sirve"), ("#install", "Instalar"), ("pages/examples.html", "Ejemplos"), ("#app", "App"), ("#help", "Ayuda"), ("#support", "Apoyar"), ("https://mnavas.github.io/", "Desarrollador")],
-  other=("", "English", "en"),
   h1="Preguntas<br>para todo.<br><em>Practicar, jugar,<br>evaluar, opinar.</em>",
   lead="Estudia para un examen. Juega trivia con tu familia. Evalúa a un curso o a toda una empresa. Pregunta qué opina la gente. Escribe las preguntas una vez y úsalas en teléfonos, en la pantalla grande o en papel.",
   cta="Pruébalo ya, en tu navegador", cta2="Instalar la versión completa",
@@ -144,6 +140,20 @@ T = {
   foot="Gratis y de código abierto, bajo la GNU GPL v3.", docs="Guía (en inglés)", issues="Reportar un problema", lic="Licencia", code="Código fuente"),
 }
 
+# The top menu, the same on every page (also the hand-written ones, see `hand` at the end). Edit it only here.
+MENU = [   # name in English, in Spanish, where it goes: "#..." is a part of the front page, "pages/..." exists only in English
+    ("play", "Try it now", "Pruébalo ya", "play/"), ("uses", "Uses", "Usos", "#uses"), ("install", "Install", "Instalar", "#install"),
+    ("examples", "Examples", "Ejemplos", "pages/examples.html"), ("app", "App", "App", "#app"), ("help", "Help", "Ayuda", "#help"),
+    ("support", "Support", "Apoyar", "#support"), ("developer", "Developer", "Desarrollador", "https://mnavas.github.io/")]
+MENU_CSS = """
+.top{position:sticky;top:0;z-index:100;background:rgb(251 249 245/.94);backdrop-filter:blur(8px);border-bottom:1px solid #e9e3d9;font:16px/1.6 Inter,system-ui,sans-serif}
+.top .w{max-width:1120px;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
+.top .brand{display:flex;align-items:center;gap:10px;font:700 1.2rem 'Bricolage Grotesque',Inter,sans-serif;text-decoration:none;color:#17130f;margin-right:auto}.top .brand img{width:32px;border-radius:8px}.top .brand b{color:#b45309;margin-left:-10px}
+.top nav{display:flex;gap:2px 20px;flex-wrap:wrap}.top nav a{color:#5d544b;text-decoration:none;font-size:.95rem;padding:6px 0}.top nav a:hover{color:#17130f}.top nav a[aria-current]{color:#b45309;font-weight:600}
+.top .lang{border:1px solid #e9e3d9;background:#fff;color:#b45309;border-radius:9px;padding:5px 12px;font-size:.95rem;font-weight:600;text-decoration:none}
+@media(max-width:860px){.top{position:static}.top .w{padding-block:10px;gap:10px}.top nav{order:3;width:100%;gap:2px 16px}}
+"""
+
 CSS = """
 :root{--ink:#17130f;--ink2:#5d544b;--honey:#f59400;--deep:#b45309;--paper:#fbf9f5;--line:#e9e3d9;--teal:#0d8f8e}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -152,11 +162,6 @@ h1,h2,h3{font-family:'Bricolage Grotesque',Inter,sans-serif;line-height:1.12;let
 h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:.6em}h3{font-size:1.25rem;margin-bottom:.3em}
 a{color:var(--deep)}img{max-width:100%;display:block}
 .w{max-width:1120px;margin:0 auto;padding:0 22px}section{padding:clamp(56px,8vw,96px) 0}
-header{position:sticky;top:0;z-index:9;background:rgb(251 249 245/.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font:700 1.2rem 'Bricolage Grotesque',Inter;text-decoration:none;color:var(--ink);margin-right:auto}.brand img{width:32px;border-radius:8px}.brand b{color:var(--deep)}
-nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--ink2);text-decoration:none;font-size:.95rem;padding:6px 0}nav a:hover{color:var(--ink)}
-.lang{border:1px solid var(--line);background:#fff;border-radius:9px;padding:5px 12px!important;font-weight:600}
 .btn{display:inline-block;background:var(--deep);color:#fff;font-weight:700;text-decoration:none;padding:.75em 1.4em;border-radius:12px;border:0;font-size:1rem;cursor:pointer}.btn:hover{filter:brightness(1.1)}
 .btn.o{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .hero{background:#17130f radial-gradient(900px 420px at 85% 0,rgb(245 148 0/.32),transparent 70%);color:#fff;padding:clamp(48px,7vw,88px) 0}
@@ -180,7 +185,7 @@ code{font-family:'JetBrains Mono',monospace;font-size:.9em}.small{color:var(--in
 .dark{background:#17130f;color:#fff}.dark p{color:#d9d2c8;max-width:40em;margin-bottom:1.4em}.dark .btn{background:var(--honey);color:var(--ink)}.dark .btn.o{background:none;color:#fff;border-color:rgb(255 255 255/.3)}
 footer{padding:36px 0;color:var(--ink2);font-size:.95rem}footer .w{display:flex;gap:18px;flex-wrap:wrap}footer span{margin-right:auto}
 dialog{border:0;border-radius:18px;padding:26px;max-width:340px;text-align:center;margin:auto}dialog::backdrop{background:rgb(0 0 0/.6)}dialog img{margin:16px auto}
-@media(max-width:860px){.hero .w,.two,.cols,.three{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1.6fr .6fr}.trio img:last-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.pair{min-height:0;max-width:420px;padding-bottom:48%}header{position:static}header .w{padding-block:10px;gap:10px}nav{order:3;width:100%;gap:2px 16px}.two img{height:auto;max-height:420px}}
+@media(max-width:860px){.hero .w,.two,.cols,.three{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1.6fr .6fr}.trio img:last-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.pair{min-height:0;max-width:420px;padding-bottom:48%}.two img{height:auto;max-height:420px}}
 @media(max-width:560px){.uses,.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
@@ -208,16 +213,22 @@ def head(l, title, desc, here, en, es, image, R, extra=""):
 <link rel="icon" type="image/png" href="{R}icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
-<style>{CSS}</style>{extra}
+<style>{CSS}{MENU_CSS}</style>{extra}
 </head>
 <body>
 """
 
-def top(l, R, other):
-    home = R + ("es/" if l == "es" else "") or "./"
-    names = dict(en=("Try it now", "Uses", "Install", "Developer", "Español"), es=("Pruébalo ya", "Usos", "Instalar", "Desarrollador", "English"))[l]
-    return f"""<header><div class="w"><a class="brand" href="{home}"><img src="{R}icon.png" alt="">Quiz<b style="margin-left:-10px">Builder</b></a>
-<nav><a href="{home}play/">{names[0]}</a><a href="{home}#uses">{names[1]}</a><a href="{home}#install">{names[2]}</a><a href="https://mnavas.github.io/">{names[3]}</a></nav><a class="lang" lang="{'en' if l == 'es' else 'es'}" href="{R}{other}" style="text-decoration:none">{names[4]}</a></div></header>
+def top(l, R, other, here="", front=False):
+    """The top menu. `other`: this page in the other language (None: no link). `here`: the MENU entry to mark."""
+    es = l == "es"; home = R + ("es/" if es else "") or "./"
+    def to(h):
+        if h.startswith("http"): return h
+        if h.startswith("#"): return h if front else home + h
+        return (R if h.startswith("pages/") else home.removeprefix("./")) + h
+    links = "".join(f'<a href="{to(h)}"{" aria-current=" + chr(34) + "page" + chr(34) if k == here else ""}>{b if es else a}</a>' for k, a, b, h in MENU)
+    lang = "" if other is None else f'<a class="lang" lang="{"en" if es else "es"}" href="{R + other or "./"}">{"English" if es else "Español"}</a>'
+    return f"""<header class="top"><div class="w"><a class="brand" href="{home}"><img src="{R}icon.png" alt="">Quiz<b>Builder</b></a>
+<nav>{links}</nav>{lang}</div></header>
 """
 
 def foot(l, R):
@@ -254,7 +265,7 @@ def play_page(l):
                    "es": ("Practica, juega en equipos, pregunta o imprime: cuestionarios en tu navegador, gratis", "Usa cuestionarios listos o pega tus preguntas. Jueguen en la tele, practica, pasa una tablet, imprime o envíalo como enlace. Sin cuenta y sin instalar nada.")}[l]
     here = lambda x: "es/play/" if x == "es" else "play/"
     no = {"en": "This page needs JavaScript, or your browser is too old. Try an up-to-date Firefox, Chrome, Edge or Safari.", "es": "Esta página necesita JavaScript, o tu navegador es muy antiguo. Prueba con Firefox, Chrome, Edge o Safari actualizados."}[l]
-    return head(l, title, desc, here(l), "play/", "es/play/", "live", R, f'<link rel="stylesheet" href="{R}play/play.css">') + top(l, R, here("en" if l == "es" else "es")) + f"""<main id="app" class="w"><p class="lead">{no}</p></main>
+    return head(l, title, desc, here(l), "play/", "es/play/", "live", R, f'<link rel="stylesheet" href="{R}play/play.css">') + top(l, R, here("en" if l == "es" else "es"), "play") + f"""<main id="app" class="w"><p class="lead">{no}</p></main>
 <script type="module" src="{R}play/app.js"></script>
 """ + foot(l, R)
 
@@ -262,7 +273,6 @@ quizzes.write(HERE / "downloads")
 
 def page(l):
     t = T[l]; R = "" if l == "en" else "../"
-    link = lambda h: h if h.startswith(("#", "http")) else R + h
     cmd = lambda c: f"<span class='cmd'><code>{c}</code><button type='button' data-ok='{t['copied']}'>{t['copy']}</button></span>"
     steps = lambda items, tail="": "<ol>" + "".join(f"<li>{x}{tail if i == len(items) - 1 else ''}</li>" for i, x in enumerate(items)) + "</ol>"
     img = lambda n, alt, cls="", lazy=True: f'<img src="{R}assets/{n}-{l}.jpg" alt="{alt}"{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""}>'
@@ -277,13 +287,11 @@ def page(l):
 <link rel="icon" type="image/png" href="{R}icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
-<style>{CSS}</style>
+<style>{CSS}{MENU_CSS}</style>
 </head>
 <body>
 <!-- Written by build.py: edit the texts there -->
-<header><div class="w"><a class="brand" href="{R or './'}{'es/' if l == 'es' else ''}"><img src="{R}icon.png" alt="">Quiz<b style="margin-left:-10px">Builder</b></a>
-<nav>{''.join(f'<a href="{link(h)}">{x}</a>' for h, x in t['nav'])}</nav><a class="lang" lang="{t['other'][2]}" href="{R}{t['other'][0] or './'}" style="text-decoration:none">{t['other'][1]}</a></div></header>
-
+{top(l, R, "" if l == "es" else "es/", front=True)}
 <section class="hero"><div class="w"><div><h1>{t['h1']}</h1><p>{t['lead']}</p>
 <div class="row"><a class="btn" href="play/">{t['cta']}</a><a class="btn o" href="#install">{t['cta2']}</a></div>
 <ul class="facts">{''.join(f'<li>{x}</li>' for x in t['facts'])}</ul></div>
@@ -342,6 +350,15 @@ files = {"index.html": page("en"), "es/index.html": page("es"), "play/index.html
 for name, text in files.items():
     (HERE / name).parent.mkdir(parents=True, exist_ok=True)
     (HERE / name).write_text(text, encoding="utf-8")
-urls = [re.sub(r"index\.html$", "", n) for n in files] + ["pages/install.html", "pages/examples.html", "pages/app.html", "articles/naruto-trivia-live-game.html"]
+# Hand-written pages: only the menu between the marks is replaced. The article has its own language buttons.
+hand = {"pages/install.html": ("install", "es/"), "pages/examples.html": ("examples", "es/"), "pages/app.html": ("app", "es/"), "articles/naruto-trivia-live-game.html": ("", None)}
+for name, (here, other) in hand.items():
+    text = (HERE / name).read_text(encoding="utf-8")
+    for mark, new in (("/* menu: build.py */", MENU_CSS), ("<!-- menu: build.py -->", "\n" + top("en", "../", other, here))):
+        parts = text.split(mark)
+        assert len(parts) == 3, f"{name}: {mark} must be there twice, around the menu"
+        text = parts[0] + mark + new + mark + parts[2]
+    (HERE / name).write_text(text, encoding="utf-8")
+urls = [re.sub(r"index\.html$", "", n) for n in files] + list(hand)
 (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 print(len(files), "pages and sitemap.xml written")

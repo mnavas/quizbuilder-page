@@ -16,11 +16,6 @@ h1,h2,h3{font-family:'Bricolage Grotesque',Inter,sans-serif;line-height:1.12;let
 h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:.6em}h3{font-size:1.25rem;margin-bottom:.3em}
 a{color:var(--deep)}img{max-width:100%;display:block}
 .w{max-width:1120px;margin:0 auto;padding:0 22px}section{padding:clamp(56px,8vw,96px) 0}
-header{position:sticky;top:0;z-index:9;background:rgb(251 249 245/.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font:700 1.2rem 'Bricolage Grotesque',Inter;text-decoration:none;color:var(--ink);margin-right:auto}.brand img{width:32px;border-radius:8px}.brand b{color:var(--deep)}
-nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--ink2);text-decoration:none;font-size:.95rem;padding:6px 0}nav a:hover{color:var(--ink)}
-.lang{border:1px solid var(--line);background:#fff;border-radius:9px;padding:5px 12px!important;font-weight:600}
 .btn{display:inline-block;background:var(--deep);color:#fff;font-weight:700;text-decoration:none;padding:.75em 1.4em;border-radius:12px;border:0;font-size:1rem;cursor:pointer}.btn:hover{filter:brightness(1.1)}
 .btn.o{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .hero{background:#17130f radial-gradient(900px 420px at 85% 0,rgb(245 148 0/.32),transparent 70%);color:#fff;padding:clamp(48px,7vw,88px) 0}
@@ -44,15 +39,22 @@ code{font-family:'JetBrains Mono',monospace;font-size:.9em}.small{color:var(--in
 .dark{background:#17130f;color:#fff}.dark p{color:#d9d2c8;max-width:40em;margin-bottom:1.4em}.dark .btn{background:var(--honey);color:var(--ink)}.dark .btn.o{background:none;color:#fff;border-color:rgb(255 255 255/.3)}
 footer{padding:36px 0;color:var(--ink2);font-size:.95rem}footer .w{display:flex;gap:18px;flex-wrap:wrap}footer span{margin-right:auto}
 dialog{border:0;border-radius:18px;padding:26px;max-width:340px;text-align:center;margin:auto}dialog::backdrop{background:rgb(0 0 0/.6)}dialog img{margin:16px auto}
-@media(max-width:860px){.hero .w,.two,.cols,.three{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1.6fr .6fr}.trio img:last-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.pair{min-height:0;max-width:420px;padding-bottom:48%}header{position:static}header .w{padding-block:10px;gap:10px}nav{order:3;width:100%;gap:2px 16px}.two img{height:auto;max-height:420px}}
+@media(max-width:860px){.hero .w,.two,.cols,.three{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}.trio{grid-template-columns:1.6fr .6fr}.trio img:last-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.pair{min-height:0;max-width:420px;padding-bottom:48%}.two img{height:auto;max-height:420px}}
 @media(max-width:560px){.uses,.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.top{position:sticky;top:0;z-index:100;background:rgb(251 249 245/.94);backdrop-filter:blur(8px);border-bottom:1px solid #e9e3d9;font:16px/1.6 Inter,system-ui,sans-serif}
+.top .w{max-width:1120px;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
+.top .brand{display:flex;align-items:center;gap:10px;font:700 1.2rem 'Bricolage Grotesque',Inter,sans-serif;text-decoration:none;color:#17130f;margin-right:auto}.top .brand img{width:32px;border-radius:8px}.top .brand b{color:#b45309;margin-left:-10px}
+.top nav{display:flex;gap:2px 20px;flex-wrap:wrap}.top nav a{color:#5d544b;text-decoration:none;font-size:.95rem;padding:6px 0}.top nav a:hover{color:#17130f}.top nav a[aria-current]{color:#b45309;font-weight:600}
+.top .lang{border:1px solid #e9e3d9;background:#fff;color:#b45309;border-radius:9px;padding:5px 12px;font-size:.95rem;font-weight:600;text-decoration:none}
+@media(max-width:860px){.top{position:static}.top .w{padding-block:10px;gap:10px}.top nav{order:3;width:100%;gap:2px 16px}}
 </style>
 </head>
 <body>
 <!-- Written by build.py from uses.py -->
-<header><div class="w"><a class="brand" href="../"><img src="../icon.png" alt="">Quiz<b style="margin-left:-10px">Builder</b></a>
-<nav><a href="../play/">Try it now</a><a href="../#uses">Uses</a><a href="../#install">Install</a><a href="https://mnavas.github.io/">Developer</a></nav><a class="lang" lang="es" href="../es/para/noche-de-trivia.html" style="text-decoration:none">Español</a></div></header>
+<header class="top"><div class="w"><a class="brand" href="../"><img src="../icon.png" alt="">Quiz<b>Builder</b></a>
+<nav><a href="../play/">Try it now</a><a href="../#uses">Uses</a><a href="../#install">Install</a><a href="../pages/examples.html">Examples</a><a href="../#app">App</a><a href="../#help">Help</a><a href="../#support">Support</a><a href="https://mnavas.github.io/">Developer</a></nav><a class="lang" lang="es" href="../es/para/noche-de-trivia.html">Español</a></div></header>
 <section class="hero use"><div class="w"><div><h1>Tonight's trivia, on your TV</h1><p>At home, at a bar, on New Year's Eve. Three rounds are ready, or write your own. Free, with no account and no limit of players.</p><div class="row"><a class="btn" href="../play/?q=trivia-night&amp;as=play">Start a game now</a><a class="btn o" href="../play/#own">Use my own questions</a></div><ul class="facts"><li>Nothing to install, no account, and what you write stays in your browser.</li></ul></div>
 <img class="s" src="../assets/live-en.jpg" alt="Trivia night"></div></section>
 <section><div class="w"><div class="cols" style="margin-top:0"><div><h2>Right now, in your browser</h2><ol><li>Connect a laptop to the TV, or mirror your phone.</li><li>Write the names of the teams and choose how many seconds they get.</li><li>Each team says or writes its answer. You show the right one and tap who got it.</li><li>At the end the scoreboard says who won.</li></ol></div><div><h2>With QuizBuilder on your computer</h2><p>Also free. One computer runs it, and everybody else just opens an address.</p><ul><li>Every phone becomes a buzzer: people join with a PIN and answer from the sofa.</li><li>Points for being right and for being fast, and a podium at the end.</li><li>Pictures in the questions.</li></ul><p><a href="../#install">How to install it →</a></p></div></div></div></section>
